@@ -1,0 +1,6 @@
+viewport width      : 768
+page height         : live 7424px, clone 7424px
+elements compared   : live 179, clone 179
+geometry/style diffs: 0
+text lines          : live 87, clone 87; missing in clone 0, extra in clone 0
+pixels different    : 249 of 5701632 (0.004%)
