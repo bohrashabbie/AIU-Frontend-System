@@ -1,0 +1,2106 @@
+{
+ "/about/careers": {
+  "file": "about__careers.json",
+  "title": "Careers | American International University | Kuwait"
+ },
+ "/about/jobs-at-aiu": {
+  "file": "about__jobs-at-aiu.json",
+  "title": "Jobs at AIU | AIU"
+ },
+ "/executive-internship-program": {
+  "file": "executive-internship-program.json",
+  "title": "Executive Internship Program | AIU Kuwait"
+ },
+ "/campus-store": {
+  "file": "campus-store.json",
+  "title": "AIU Campus Store | American International University Kuwait"
+ },
+ "/business-services": {
+  "file": "business-services.json",
+  "title": "Business Services | AIU Kuwait"
+ },
+ "/contact": {
+  "file": "contact.json",
+  "title": "Contact Us | American International University | Kuwait"
+ },
+ "/location": {
+  "file": "location.json",
+  "title": "Location | American International University | Kuwait"
+ },
+ "/new-admissions": {
+  "file": "new-admissions.json",
+  "title": "New Student Admissions | AIU Kuwait"
+ },
+ "/admissions": {
+  "file": "admissions.json",
+  "title": "First Time University Student Admissions | AIU Kuwait"
+ },
+ "/transfer-admissions": {
+  "file": "transfer-admissions.json",
+  "title": "Transfer Student Admissions at AIU | AIU Kuwait"
+ },
+ "/tuition-rates": {
+  "file": "tuition-rates.json",
+  "title": "Current Academic Year Tuition Rates | AIU Kuwait"
+ },
+ "/faqs": {
+  "file": "faqs.json",
+  "title": "Frequently Asked Student Admission Questions | AIU Kuwait"
+ },
+ "/dual-enrollment": {
+  "file": "dual-enrollment.json",
+  "title": "Dual Enrollment for High School Students | AIU Kuwait"
+ },
+ "/academics": {
+  "file": "academics.json",
+  "title": "Academic Degree Program List | AIU Kuwait"
+ },
+ "/foundation-program": {
+  "file": "foundation-program.json",
+  "title": "Foundational Skills Program | AIU Kuwait"
+ },
+ "/academic-calendar": {
+  "file": "academic-calendar.json",
+  "title": "Academic Calendar | American International University"
+ },
+ "/about": {
+  "file": "about.json",
+  "title": "About Us | American International University | Kuwait"
+ },
+ "/about/leadership": {
+  "file": "about__leadership.json",
+  "title": "Leadership Team | American International University | Kuwait"
+ },
+ "/university-board": {
+  "file": "university-board.json",
+  "title": "University Board | AIU Kuwait"
+ },
+ "/about/human-resources": {
+  "file": "about__human-resources.json",
+  "title": "Human Resources | AIU"
+ },
+ "/about/campus": {
+  "file": "about__campus.json",
+  "title": "Campus | American International University | Kuwait"
+ },
+ "/partnerships": {
+  "file": "partnerships.json",
+  "title": "Partnerships | American International University | Kuwait"
+ },
+ "/news": {
+  "file": "news.json",
+  "title": "News & Events | American International University | Kuwait"
+ },
+ "/film-festival": {
+  "file": "film-festival.json",
+  "title": "AIU Film Festival 2025 | Kuwait"
+ },
+ "/ai-cybersecurity-forum": {
+  "file": "ai-cybersecurity-forum.json",
+  "title": "AI + Cybersecurity Forum | AIU Kuwait"
+ },
+ "/library": {
+  "file": "library.json",
+  "title": "Library | American International University | Kuwait"
+ },
+ "/library-resources": {
+  "file": "library-resources.json",
+  "title": "Library Resources | American International University | Kuwait"
+ },
+ "/library-visit-us": {
+  "file": "library-visit-us.json",
+  "title": "Library Visit Us | American International University | Kuwait"
+ },
+ "/life": {
+  "file": "life.json",
+  "title": "Student Life Campus Experience | AIU Kuwait"
+ },
+ "/life/orientation": {
+  "file": "life__orientation.json",
+  "title": "New Student Orientation Information | AIU Kuwait"
+ },
+ "/life/involved": {
+  "file": "life__involved.json",
+  "title": "Office of Student Engagement - Get Involved! | AIU Kuwait"
+ },
+ "/life/clubs": {
+  "file": "life__clubs.json",
+  "title": "Student Clubs and Organizations | AIU Kuwait"
+ },
+ "/life/health-wellness": {
+  "file": "life__health-wellness.json",
+  "title": "Student Athletic Center for Health & Wellness | AIU Kuwait"
+ },
+ "/life/tutoring": {
+  "file": "life__tutoring.json",
+  "title": "Student Success Center Writing & Tutoring Services | AIU Kuwait"
+ },
+ "/life/career-center": {
+  "file": "life__career-center.json",
+  "title": "Student Career Center - Career Advisement & More | AIU Kuwait"
+ },
+ "/life/conduct-safety": {
+  "file": "life__conduct-safety.json",
+  "title": "Student Code of Conduct and Student Handbook | AIU Kuwait"
+ },
+ "/news/meet-the-speakers--3rd-annual-ai-cybersecurity-gcc-forum": {
+  "file": "news__meet-the-speakers--3rd-annual-ai-cybersecurity-gcc-forum.json",
+  "title": "Meet the Speakers of the 3rd Annual AI & Cybersecurity GCC Forum 2025  | AIU"
+ },
+ "/news/club-spotlight": {
+  "file": "news__club-spotlight.json",
+  "title": "AIU Club Spotlight: Exploring Passions and Connecting Students Every Semester | AIU"
+ },
+ "/news/ai-and-cybersecurity-gcc-forum-2025": {
+  "file": "news__ai-and-cybersecurity-gcc-forum-2025.json",
+  "title": "AIU&rsquo;s 3rd Annual AI & Cybersecurity GCC Forum: Powering the Future from Kuwait | AIU"
+ },
+ "/careers": {
+  "file": "careers.json",
+  "title": "Careers | AIU"
+ },
+ "/careers/employment-information": {
+  "file": "careers__employment-information.json",
+  "title": "Employment Information | AIU"
+ },
+ "/careers/faqs": {
+  "file": "careers__faqs.json",
+  "title": "FAQs | AIU"
+ },
+ "/careers/employment-references": {
+  "file": "careers__employment-references.json",
+  "title": "Employment References | AIU"
+ },
+ "/careers/degree-authentication": {
+  "file": "careers__degree-authentication.json",
+  "title": "Degree Authentication | AIU"
+ },
+ "/careers/housing": {
+  "file": "careers__housing.json",
+  "title": "Housing for Overseas Faculty | AIU"
+ },
+ "/careers/jobs": {
+  "file": "careers__jobs.json",
+  "title": "Job Opportunities | AIU"
+ },
+ "/careers/212690": {
+  "file": "careers__212690.json",
+  "title": "Contact Us | AIU"
+ },
+ "/schools/arts-sciences": {
+  "file": "schools__arts-sciences.json",
+  "title": "School of Arts and Sciences | American International University Kuwait"
+ },
+ "/schools/architecture-design": {
+  "file": "schools__architecture-design.json",
+  "title": "School of Architecture & Design"
+ },
+ "/academics/graphic-design": {
+  "file": "academics__graphic-design.json",
+  "title": "Bachelor of Fine Arts in Graphic Design | AIU Kuwait"
+ },
+ "/academics/interior-design": {
+  "file": "academics__interior-design.json",
+  "title": "Bachelor of Fine Arts in Interior Design | AIU Kuwait"
+ },
+ "/schools/business": {
+  "file": "schools__business.json",
+  "title": "School of Business | AIU"
+ },
+ "/academics/accounting": {
+  "file": "academics__accounting.json",
+  "title": "BS in Business Administration-Accounting | AIU Kuwait"
+ },
+ "/academics/finance": {
+  "file": "academics__finance.json",
+  "title": "BS in Business Administration - Finance | AIU Kuwait"
+ },
+ "/academics/business-administration": {
+  "file": "academics__business-administration.json",
+  "title": "BS in Business Administration - Management | AIU Kuwait"
+ },
+ "/schools/engineering-computing": {
+  "file": "schools__engineering-computing.json",
+  "title": "School of Engineering & Computing"
+ },
+ "/academics/biomedical-engineering": {
+  "file": "academics__biomedical-engineering.json",
+  "title": "Bachelor of Science in Biomedical Engineering | AIU Kuwait"
+ },
+ "/academics/chemical-engineering": {
+  "file": "academics__chemical-engineering.json",
+  "title": "Bachelor of Science in Chemical Engineering | AIU Kuwait"
+ },
+ "/academics/civil-engineering": {
+  "file": "academics__civil-engineering.json",
+  "title": "Bachelor of Science Degree in Civil Engineering | AIU Kuwait"
+ },
+ "/academics/computer-science": {
+  "file": "academics__computer-science.json",
+  "title": "Bachelor of Science Degree in Computer Science | AIU Kuwait"
+ },
+ "/academics/electrical-engineering": {
+  "file": "academics__electrical-engineering.json",
+  "title": "BS Degree in Electrical & Computer Engineering | AIU Kuwait"
+ },
+ "/academics/industrial-engineering": {
+  "file": "academics__industrial-engineering.json",
+  "title": "Industrial Bachelor of Science Degree in Industrial Engineering | AIU Kuwait"
+ },
+ "/academics/mechanical-engineering": {
+  "file": "academics__mechanical-engineering.json",
+  "title": "Bachelor of Science Degree in Industrial Engineering | AIU Kuwait"
+ },
+ "/academics/biotechnology": {
+  "file": "academics__biotechnology.json",
+  "title": "Bachelor of Science Degree in Biotechnology | AIU Kuwait"
+ },
+ "/academics/229258": {
+  "file": "academics__229258.json",
+  "title": "| AIU"
+ },
+ "/english-foundation-program": {
+  "file": "english-foundation-program.json",
+  "title": "English ESL Foundation Program | AIU Kuwait"
+ },
+ "/math-foundation-program": {
+  "file": "math-foundation-program.json",
+  "title": "Mathematics Foundation Program | AIU Kuwait"
+ },
+ "/news/aiu-kuwait-oil-company-partnership": {
+  "file": "news__aiu-kuwait-oil-company-partnership.json",
+  "title": "Kuwait Oil Company Partners with AIU: Advancing Student Careers with Field Training | AIU"
+ },
+ "/news/aiu-signs-official-mou-with-national-bank-of-kuwait": {
+  "file": "news__aiu-signs-official-mou-with-national-bank-of-kuwait.json",
+  "title": "AIU Signs Official MoU with National Bank of Kuwait | AIU"
+ },
+ "/news/university-of-miami-and-american-international-university": {
+  "file": "news__university-of-miami-and-american-international-university.json",
+  "title": "University of Miami and American International University Forge Strategic Partnership to Expand Academic and Research Opportunities  | AIU"
+ },
+ "/news/aiu-hosts-third-annual-career-fair-on-april-16--2025-": {
+  "file": "news__aiu-hosts-third-annual-career-fair-on-april-16--2025-.json",
+  "title": "AIU Hosts Third Annual Career Fair on April 16, 2025  | AIU"
+ },
+ "/news/armfield-training-at-aiu-chemical-engineering-lab": {
+  "file": "news__armfield-training-at-aiu-chemical-engineering-lab.json",
+  "title": "Empowering Innovation: Armfield Training at AIU&rsquo;s Advanced Chemical Engineering Lab  | AIU"
+ },
+ "/news/asu-thunderbird-alumni-gathering-in-kuwait": {
+  "file": "news__asu-thunderbird-alumni-gathering-in-kuwait.json",
+  "title": "ASU&ndash;Thunderbird Alumni Gathering in Kuwait: Building Bridges Across Borders  | AIU"
+ },
+ "/news/aiu-alumni-gathering-2025": {
+  "file": "news__aiu-alumni-gathering-2025.json",
+  "title": "AIU Alumni Gathering 2025: A Celebration of Stories, Connections, and Community  | AIU"
+ },
+ "/news/annual-research-workshop-2025-at-aiu": {
+  "file": "news__annual-research-workshop-2025-at-aiu.json",
+  "title": "Annual Research Workshop 2025 at AIU: A Platform for Collaboration and Innovation | AIU"
+ },
+ "/news/aiu--proudly-concluded-its-new-student-orientation": {
+  "file": "news__aiu--proudly-concluded-its-new-student-orientation.json",
+  "title": "AIU Welcomes New Students for Fall 2025 | AIU"
+ },
+ "/news/page/2": {
+  "file": "news__page__2.json",
+  "title": "News & Events | American International University | Kuwait"
+ },
+ "/art-contest-gallery": {
+  "file": "art-contest-gallery.json",
+  "title": "Art Contest Gallery | AIU"
+ },
+ "/art-contest-gallery/232936": {
+  "file": "art-contest-gallery__232936.json",
+  "title": "Islamic Art and Architecture | AIU"
+ },
+ "/art-contest-gallery/232858": {
+  "file": "art-contest-gallery__232858.json",
+  "title": "Ocean's Touch | AIU"
+ },
+ "/art-contest-gallery/232941": {
+  "file": "art-contest-gallery__232941.json",
+  "title": "Jungle Owl - 3D Print | AIU"
+ },
+ "/art-contest-gallery/232843": {
+  "file": "art-contest-gallery__232843.json",
+  "title": "Al Hamdullah | AIU"
+ },
+ "/art-contest-gallery/232868": {
+  "file": "art-contest-gallery__232868.json",
+  "title": "Calligraphy Tower | AIU"
+ },
+ "/art-contest-gallery/232878": {
+  "file": "art-contest-gallery__232878.json",
+  "title": "Modern Typography | AIU"
+ },
+ "/art-contest-gallery/232921": {
+  "file": "art-contest-gallery__232921.json",
+  "title": "Harmonious Equilibrium | AIU"
+ },
+ "/art-contest-gallery/232926": {
+  "file": "art-contest-gallery__232926.json",
+  "title": "The Crops | AIU"
+ },
+ "/art-contest-gallery/232931": {
+  "file": "art-contest-gallery__232931.json",
+  "title": "The Waves | AIU"
+ },
+ "/art-contest-gallery/232838": {
+  "file": "art-contest-gallery__232838.json",
+  "title": "Mary and the Lamb | AIU"
+ },
+ "/art-contest-gallery/232863": {
+  "file": "art-contest-gallery__232863.json",
+  "title": "Celestial Blueprint | AIU"
+ },
+ "/art-contest-gallery/232818": {
+  "file": "art-contest-gallery__232818.json",
+  "title": "| AIU"
+ },
+ "/art-contest-gallery/232853": {
+  "file": "art-contest-gallery__232853.json",
+  "title": "The Lost Vessel | AIU"
+ },
+ "/art-contest-gallery/232808": {
+  "file": "art-contest-gallery__232808.json",
+  "title": "Morning Breaks | AIU"
+ },
+ "/art-contest-gallery/232813": {
+  "file": "art-contest-gallery__232813.json",
+  "title": "The Beauty of Nature in the Dark of Night | AIU"
+ },
+ "/art-contest-gallery/232848": {
+  "file": "art-contest-gallery__232848.json",
+  "title": "Painted Lady Butterfly | AIU"
+ },
+ "/art-contest-gallery/232946": {
+  "file": "art-contest-gallery__232946.json",
+  "title": "God Crops | AIU"
+ },
+ "/art-contest-gallery/232951": {
+  "file": "art-contest-gallery__232951.json",
+  "title": "Photography Submissions | AIU"
+ },
+ "/faculty": {
+  "file": "faculty.json",
+  "title": "Faculty | AIU"
+ },
+ "/news/aiu-kuwait-international-film-festival-2025": {
+  "file": "news__aiu-kuwait-international-film-festival-2025.json",
+  "title": "Open Call for Film Submissions &ndash; AIU Kuwait International Film Festival 2025  | AIU"
+ },
+ "/news/aiu-announces-new-student-orientation-dates-for-fall-2025": {
+  "file": "news__aiu-announces-new-student-orientation-dates-for-fall-2025.json",
+  "title": "Welcome Home: AIU Announces New Student Orientation Dates for Fall 2025 | AIU"
+ },
+ "/news/apply-for-puc-scholarships": {
+  "file": "news__apply-for-puc-scholarships.json",
+  "title": "Secure Your Future at AIU with PUC Scholarships | AIU"
+ },
+ "/news/fall-2025-admissions-now-open": {
+  "file": "news__fall-2025-admissions-now-open.json",
+  "title": "AIU Connects with Future Students at Avenues and Al Khiran Malls - Fall 2025 Admissions Now Open | AIU"
+ },
+ "/news/building-professional-confidence-at-aiu": {
+  "file": "news__building-professional-confidence-at-aiu.json",
+  "title": "Building Professional Confidence at AIU  | AIU"
+ },
+ "/news/aiu-class-of-2025-graduation-ceremony": {
+  "file": "news__aiu-class-of-2025-graduation-ceremony.json",
+  "title": "AIU Celebrates Class of 2025 | AIU"
+ },
+ "/news/page/3": {
+  "file": "news__page__3.json",
+  "title": "News & Events | American International University | Kuwait"
+ },
+ "/art-contest-gallery/232873": {
+  "file": "art-contest-gallery__232873.json",
+  "title": "| AIU"
+ },
+ "/art-contest-gallery/232833": {
+  "file": "art-contest-gallery__232833.json",
+  "title": "| AIU"
+ },
+ "/art-contest-gallery/232828": {
+  "file": "art-contest-gallery__232828.json",
+  "title": "The Flower in the Vase | AIU"
+ },
+ "/art-contest-gallery/232823": {
+  "file": "art-contest-gallery__232823.json",
+  "title": "Desert Stars | AIU"
+ },
+ "/news/aiu-inspires-future-leaders-at-ajyal-expo-": {
+  "file": "news__aiu-inspires-future-leaders-at-ajyal-expo-.json",
+  "title": "AIU Inspires Future Leaders at Ajyal Expo  | AIU"
+ },
+ "/news/hawraa-mairza-wins-best-feasible-prototype-innovation-award": {
+  "file": "news__hawraa-mairza-wins-best-feasible-prototype-innovation-award.json",
+  "title": "AIU Student Hawraa Mairza Wins Best Feasible Prototype Innovation Award at GCC Hackathon | AIU"
+ },
+ "/news/join-aiu-s-2025-graduation-celebration-at-arena-360": {
+  "file": "news__join-aiu-s-2025-graduation-celebration-at-arena-360.json",
+  "title": "Join AIU&rsquo;s 2025 Graduation Celebration at ARENA 360! | AIU"
+ },
+ "/news/aiu-celebrates-international-jazz-day-2025": {
+  "file": "news__aiu-celebrates-international-jazz-day-2025.json",
+  "title": "AIU Celebrates International Jazz Day with a Unique Fusion of Music, History, and Design  | AIU"
+ },
+ "/news/aiu-research-team-wins-best-paper-award": {
+  "file": "news__aiu-research-team-wins-best-paper-award.json",
+  "title": "AIU Research Team Wins Best Paper Award at Prestigious SSD 2025 Conference  | AIU"
+ },
+ "/news/divine-creations-2025": {
+  "file": "news__divine-creations-2025.json",
+  "title": "Divine Creations 2025: A Celebration of Artistic Brilliance at AIU  | AIU"
+ },
+ "/news/page/4": {
+  "file": "news__page__4.json",
+  "title": "News & Events | American International University | Kuwait"
+ },
+ "/news/aiu-nominated-for--zairi-international-award-for-excellence": {
+  "file": "news__aiu-nominated-for--zairi-international-award-for-excellence.json",
+  "title": "AIU Nominated for Prestigious Zairi International Award for Excellence in Higher Education  | AIU"
+ },
+ "/news/aiu-proudly-hosted-space-week-2025": {
+  "file": "news__aiu-proudly-hosted-space-week-2025.json",
+  "title": "AIU Proudly Hosted Space Week 2025: A Celebration of Regional Innovation & Discovery | AIU"
+ },
+ "/news/aiu-early-bird-applications-open-april-5--2025-": {
+  "file": "news__aiu-early-bird-applications-open-april-5--2025-.json",
+  "title": "Apply Early & Secure Your Future: AIU Early Bird Applications Open April 5, 2025  | AIU"
+ },
+ "/news/gergean-lights-up-aiu-with-joy-and-tradition": {
+  "file": "news__gergean-lights-up-aiu-with-joy-and-tradition.json",
+  "title": "Gergean Lights Up AIU with Joy and Tradition | AIU"
+ },
+ "/news/join-the-divine-creation-art-contest": {
+  "file": "news__join-the-divine-creation-art-contest.json",
+  "title": "Join the Divine Creation Art Contest. | AIU"
+ },
+ "/news/the-ultimate-guide-to-fasting-in-university-life-": {
+  "file": "news__the-ultimate-guide-to-fasting-in-university-life-.json",
+  "title": "Balancing Health & Study: The Ultimate Guide to Fasting in University Life  | AIU"
+ },
+ "/news/creating-a-winning-linkedin-profile-as-a-student-": {
+  "file": "news__creating-a-winning-linkedin-profile-as-a-student-.json",
+  "title": "Creating a Winning LinkedIn Profile as a Student  | AIU"
+ },
+ "/news/embracing-family-traditions-to-learn-during-ramadan": {
+  "file": "news__embracing-family-traditions-to-learn-during-ramadan.json",
+  "title": "Embracing Family Traditions During Ramadan | AIU"
+ },
+ "/news/page/5": {
+  "file": "news__page__5.json",
+  "title": "News & Events | American International University | Kuwait"
+ },
+ "/news/aiu-celebrates-kuwait-national-and-liberation-day": {
+  "file": "news__aiu-celebrates-kuwait-national-and-liberation-day.json",
+  "title": "AIU Celebrates Kuwait National and Liberation Day with Cultural Festivities  | AIU"
+ },
+ "/news/celebrating-aiu-s-success-at-hackathon-kuwait": {
+  "file": "news__celebrating-aiu-s-success-at-hackathon-kuwait.json",
+  "title": "Celebrating AIU&rsquo;s Success at Hackathon Kuwait &ndash; IoT Competition | AIU"
+ },
+ "/news/the-university-of-miami": {
+  "file": "news__the-university-of-miami.json",
+  "title": "AIU Hosts Specialized Short Course on Renewable Integration in Energy Communities with the University of Miami  | AIU"
+ },
+ "/news/international-university-expo-riyadh-2025": {
+  "file": "news__international-university-expo-riyadh-2025.json",
+  "title": "AIU Expands Global Presence at International University Expo Riyadh 2025 | AIU"
+ },
+ "/news/join-aiu-at-the-riyadh-expo-2025--platinum-sponsorship": {
+  "file": "news__join-aiu-at-the-riyadh-expo-2025--platinum-sponsorship.json",
+  "title": "Join AIU at the Riyadh Expo 2025: Platinum Sponsorship and Explore Top Academic Opportunities  | AIU"
+ },
+ "/news/kuwait-s-national-and-liberation-day": {
+  "file": "news__kuwait-s-national-and-liberation-day.json",
+  "title": "The Significance of Kuwait&rsquo;s National and Liberation Day: A Time for Unity and Pride  | AIU"
+ },
+ "/news/scenes-from-new-student-orientation---spring-2025": {
+  "file": "news__scenes-from-new-student-orientation---spring-2025.json",
+  "title": "Scenes from New Student Orientation &ndash; Spring 2025 | AIU"
+ },
+ "/news/welcome-to-spring-2025": {
+  "file": "news__welcome-to-spring-2025.json",
+  "title": "Welcome to Spring 2025: New Student Orientation on January 20 at AIU! | AIU"
+ },
+ "/news/page/6": {
+  "file": "news__page__6.json",
+  "title": "News & Events | American International University | Kuwait"
+ },
+ "/news/a-modern-kuwait": {
+  "file": "news__a-modern-kuwait.json",
+  "title": "A Modern Kuwait: How the Country is Embracing Innovation and Education | AIU"
+ },
+ "/news/top-10-must-visit-landmarks-in-kuwait": {
+  "file": "news__top-10-must-visit-landmarks-in-kuwait.json",
+  "title": "Top 10 Must-Visit Landmarks in Kuwait for Students and Visitors | AIU"
+ },
+ "/news/the-rich-heritage-of-kuwait": {
+  "file": "news__the-rich-heritage-of-kuwait.json",
+  "title": "The Rich Heritage of Kuwait: A Journey Through its Culture and Traditions  | AIU"
+ },
+ "/news/join-aiu-s-civil-engineering-program": {
+  "file": "news__join-aiu-s-civil-engineering-program.json",
+  "title": "Join AIU's Civil Engineering Program &ndash; Spring 2025 Admissions Now Open | AIU"
+ },
+ "/news/aiu-participates-in-the-21st-annual-science": {
+  "file": "news__aiu-participates-in-the-21st-annual-science.json",
+  "title": "AIU Participates in the 21st Annual Science and Technology in Society (STS) Forum in Japan | AIU"
+ },
+ "/news/life-after-finals": {
+  "file": "news__life-after-finals.json",
+  "title": "Life After Finals: Transitioning from Exam Season to Winter Break | AIU"
+ },
+ "/news/aiu-secures-thrilling-comeback-victory": {
+  "file": "news__aiu-secures-thrilling-comeback-victory.json",
+  "title": "AIU Secures Thrilling Comeback Victory Over KTech in UAAK Football League | AIU"
+ },
+ "/news/aiu-speech-and-debate-team-wins-3rd-place": {
+  "file": "news__aiu-speech-and-debate-team-wins-3rd-place.json",
+  "title": "AIU Speech and Debate Team Wins 3rd Place at National Championship | AIU"
+ },
+ "/news/page/7": {
+  "file": "news__page__7.json",
+  "title": "News & Events | American International University | Kuwait"
+ },
+ "/news/join-aiu-s-biomedical-engineering-program---spring-2025": {
+  "file": "news__join-aiu-s-biomedical-engineering-program---spring-2025.json",
+  "title": "Join AIU's Biomedical Engineering Program &ndash; Spring 2025 Admissions Now Open | AIU"
+ },
+ "/news/aiu-students-shape-the-identity-of-the-red-palace-and-arms": {
+  "file": "news__aiu-students-shape-the-identity-of-the-red-palace-and-arms.json",
+  "title": "AIU Students Shape the Identity of The Red Palace and Arms and Armory Museum  | AIU"
+ },
+ "/news/aiu-kuwait-opens-spring-admissions-for-aspiring-students": {
+  "file": "news__aiu-kuwait-opens-spring-admissions-for-aspiring-students.json",
+  "title": "Apply to AIU for Spring 2025 | AIU"
+ },
+ "/news/aiu-signs-mou-with-ge-verona": {
+  "file": "news__aiu-signs-mou-with-ge-verona.json",
+  "title": "AIU Signs MOU with GE Verona to Strengthen Collaboration and Drive Workforce Development | AIU"
+ },
+ "/news/celebrating-excellence-film-festival": {
+  "file": "news__celebrating-excellence-film-festival.json",
+  "title": "Celebrating Excellence at the AIU Kuwait International Film Festival: A Night to Remember | AIU"
+ },
+ "/news/insights-on-kuwaiti-film-production": {
+  "file": "news__insights-on-kuwaiti-film-production.json",
+  "title": "Insights on Kuwaiti Film Production: A Session with Mr. Abdulla Ghazi Al Mudhaf at AIU KIFF | AIU"
+ },
+ "/news/232070": {
+  "file": "news__232070.json",
+  "title": "AIU Brings Together Celebrated Kuwaiti Directors at Cinescape | AIU"
+ },
+ "/news/script-to-screen": {
+  "file": "news__script-to-screen.json",
+  "title": "Script to Screen: The Journey of a Film&rsquo;s Story  | AIU"
+ },
+ "/news/page/8": {
+  "file": "news__page__8.json",
+  "title": "News & Events | American International University | Kuwait"
+ },
+ "/news/start-making-your-own-films--a-beginner-guide": {
+  "file": "news__start-making-your-own-films--a-beginner-guide.json",
+  "title": "How You Can Start Making Your Own Films: A Beginner&rsquo;s Guide  | AIU"
+ },
+ "/news/the-aiu-kuwait-international-film-festiva": {
+  "file": "news__the-aiu-kuwait-international-film-festiva.json",
+  "title": "The AIU Kuwait International Film Festival: A Logo Inspired by Kuwaiti Sadu  | AIU"
+ },
+ "/news/announcing-the-aiu-kuwait-international-film-festival": {
+  "file": "news__announcing-the-aiu-kuwait-international-film-festival.json",
+  "title": "Announcing the AIU Kuwait International Film Festival: November 10&ndash;16  | AIU"
+ },
+ "/news/collaboration-with-effat-university": {
+  "file": "news__collaboration-with-effat-university.json",
+  "title": "AIU Kuwait International Film Festival Highlights Saudi Filmmaking in Collaboration with Effat University  | AIU"
+ },
+ "/news/meet-the-jury": {
+  "file": "news__meet-the-jury.json",
+  "title": "Meet the Jury of the AIU Kuwait International Film Festival 2024  | AIU"
+ },
+ "/news/from-indie-to-blockbuster--the-rise-of-independent-films": {
+  "file": "news__from-indie-to-blockbuster--the-rise-of-independent-films.json",
+  "title": "From Indie to Blockbuster: The Rise of Independent Films  | AIU"
+ },
+ "/news/the-evolution-of-film-genres--trends-and-transformations-": {
+  "file": "news__the-evolution-of-film-genres--trends-and-transformations-.json",
+  "title": "The Evolution of Film Genres: Trends and Transformations  | AIU"
+ },
+ "/news/the-ai--cybersecurity-gcc-forum-highlights": {
+  "file": "news__the-ai--cybersecurity-gcc-forum-highlights.json",
+  "title": "The AI & Cybersecurity GCC Forum | Highlights | AIU"
+ },
+ "/news/page/9": {
+  "file": "news__page__9.json",
+  "title": "News & Events | American International University | Kuwait"
+ },
+ "/news/exploring-the-nation-s-cinematic-heritage": {
+  "file": "news__exploring-the-nation-s-cinematic-heritage.json",
+  "title": "Kuwait on Camera: Exploring the Nation&rsquo;s Cinematic Heritage  | AIU"
+ },
+ "/news/231874": {
+  "file": "news__231874.json",
+  "title": "Meet the Father of Modern AI at AIU's second AI & Cybersecurity GCC Forum | AIU"
+ },
+ "/news/unlocking-opportunities-while-navigating-challenges": {
+  "file": "news__unlocking-opportunities-while-navigating-challenges.json",
+  "title": "Artificial Intelligence: Unlocking Opportunities While Navigating Challenges | AIU"
+ },
+ "/news/visionaries-of-ai-cybersecurity-at-the-gcc-forum": {
+  "file": "news__visionaries-of-ai-cybersecurity-at-the-gcc-forum.json",
+  "title": "Unveiling the Visionaries of AI & Cybersecurity at the GCC Forum | AIU"
+ },
+ "/news/ai---cybersecurity--revolutionizing-digital-defense": {
+  "file": "news__ai---cybersecurity--revolutionizing-digital-defense.json",
+  "title": "AI & Cybersecurity: Revolutionizing Digital Defense | AIU"
+ },
+ "/news/loomberg-certifications-at-aiu-school-of-business": {
+  "file": "news__loomberg-certifications-at-aiu-school-of-business.json",
+  "title": "Unlocking Success with Bloomberg Certifications at the AIU School of Business | AIU"
+ },
+ "/news/scenes-from-nso-fall-2024": {
+  "file": "news__scenes-from-nso-fall-2024.json",
+  "title": "Scenes from NSO Fall 2024 | AIU"
+ },
+ "/news/things-every-university-student-needs": {
+  "file": "news__things-every-university-student-needs.json",
+  "title": "10 Essential Things Every University Student Needs for Their First Semester | AIU"
+ },
+ "/news/page/10": {
+  "file": "news__page__10.json",
+  "title": "News & Events | American International University | Kuwait"
+ },
+ "/news/freshman-tips-fall-2024": {
+  "file": "news__freshman-tips-fall-2024.json",
+  "title": "10 Things Every Freshman Needs to Know Before Starting Their First Semester at University | AIU"
+ },
+ "/news/ai---cybersecurity-gcc-forum-2024": {
+  "file": "news__ai---cybersecurity-gcc-forum-2024.json",
+  "title": "AIU announces the second annual AI & Cybersecurity GCC Forum 2024 in Partnership with NCSC | AIU"
+ },
+ "/news/kuwait-international-film-festival--now-open-for-submissions": {
+  "file": "news__kuwait-international-film-festival--now-open-for-submissions.json",
+  "title": "Discover the Kuwait International Film Festival: Now Open for Submissions | AIU"
+ },
+ "/news/career-opportunities-for-aiu-biotechnology-graduates-": {
+  "file": "news__career-opportunities-for-aiu-biotechnology-graduates-.json",
+  "title": "Career Opportunities for AIU Biotechnology Graduates  | AIU"
+ },
+ "/news/aiu-application-process-fall-2024": {
+  "file": "news__aiu-application-process-fall-2024.json",
+  "title": "A Guide to AIU's Application Process for Fall 2024 | AIU"
+ },
+ "/news/innovative-research-happening-in-biotechnology-fall-2024": {
+  "file": "news__innovative-research-happening-in-biotechnology-fall-2024.json",
+  "title": "Innovative Research in Biotechnology | AIU"
+ },
+ "/news/the-impact-of-globalization-on-business-studies": {
+  "file": "news__the-impact-of-globalization-on-business-studies.json",
+  "title": "The Impact of Globalization on Business Studies | AIU"
+ },
+ "/news/building-professional-relationships-fall-2024": {
+  "file": "news__building-professional-relationships-fall-2024.json",
+  "title": "Building Professional Relationships While at University: Your Pathway to Success | AIU"
+ },
+ "/news/page/11": {
+  "file": "news__page__11.json",
+  "title": "News & Events | American International University | Kuwait"
+ },
+ "/news/choosing-the-right-business-major": {
+  "file": "news__choosing-the-right-business-major.json",
+  "title": "Choosing the Right Business Major at AIU: Finance, Accounting, or Management?  | AIU"
+ },
+ "/news/how-internships-enhance-career-prospects-for-aiu-students": {
+  "file": "news__how-internships-enhance-career-prospects-for-aiu-students.json",
+  "title": "How Internships Enhance Career Prospects for AIU Students | AIU"
+ },
+ "/news/dr-mosab-alrashed-aiu-engineering-innovator": {
+  "file": "news__dr-mosab-alrashed-aiu-engineering-innovator.json",
+  "title": "Dr. Mosab Alrashed: AIU's Engineering Innovator  | AIU"
+ },
+ "/news/specializations-in-aiu-computer-science-fall-2024": {
+  "file": "news__specializations-in-aiu-computer-science-fall-2024.json",
+  "title": "Specializations in AIU's Computer Science Program: From AI to Cybersecurity | AIU"
+ },
+ "/news/top-5-reasons-to-study-computer-science-at-aiu": {
+  "file": "news__top-5-reasons-to-study-computer-science-at-aiu.json",
+  "title": "Top 5 Reasons to Study Computer Science at AIU | AIU"
+ },
+ "/news/industry-4-0": {
+  "file": "news__industry-4-0.json",
+  "title": "How AIU's Engineering Programs Prepare You for Industry 4.0 | AIU"
+ },
+ "/news/the-future-of-engineering-fall-2024": {
+  "file": "news__the-future-of-engineering-fall-2024.json",
+  "title": "The Future of Engineering at AIU: Innovations, Challenges, and Opportunities | AIU"
+ },
+ "/news/dr--amir-irani-s-journey-through-innovation": {
+  "file": "news__dr--amir-irani-s-journey-through-innovation.json",
+  "title": "AIU Faculty Member, Dr. Amir Irani, Visits the University of Nottingham, Institut Laue-Langevin, and CERN | AIU"
+ },
+ "/news/page/12": {
+  "file": "news__page__12.json",
+  "title": "News & Events | American International University | Kuwait"
+ },
+ "/news/class-of-2024-graduation-ceremony": {
+  "file": "news__class-of-2024-graduation-ceremony.json",
+  "title": "Celebrating Our Students: AIU&rsquo;s Class of 2024 Graduation Ceremony | AIU"
+ },
+ "/news/scad-deans-list-student": {
+  "file": "news__scad-deans-list-student.json",
+  "title": "Celebrating Excellence: AIU's School of Architecture and Design Honors Dean's List Students | AIU"
+ },
+ "/news/231506": {
+  "file": "news__231506.json",
+  "title": "Scenes from the AIU Commencement 2024 | AIU"
+ },
+ "/news/navigating-new-waters-by-dr--mohamed-alqattan": {
+  "file": "news__navigating-new-waters-by-dr--mohamed-alqattan.json",
+  "title": "Navigating New Waters: Understanding \"The Kuwaiti Blue Economy and its Potential Obstacles\" by Dr. Mohamed Alqattan | AIU"
+ },
+ "/news/navigating-post-graduation": {
+  "file": "news__navigating-post-graduation.json",
+  "title": "Navigating Post-Graduation: Tips and Insights for the Next Chapter  | AIU"
+ },
+ "/news/aiu-school-of-arts-and-sciences-symposium": {
+  "file": "news__aiu-school-of-arts-and-sciences-symposium.json",
+  "title": "Celebrating Innovation and Talent: Highlights from the 1st Annual AIU School of Arts and Sciences Symposium  | AIU"
+ },
+ "/news/building-a-gesture-controlled-robotic-arm": {
+  "file": "news__building-a-gesture-controlled-robotic-arm.json",
+  "title": "Building a Gesture-Controlled Robotic Arm Powered by AI. | AIU"
+ },
+ "/news/kuwait-shines-at-international-ai-youth-forum": {
+  "file": "news__kuwait-shines-at-international-ai-youth-forum.json",
+  "title": "Unveiling Innovation: Kuwait Shines at International AI Youth Forum  | AIU"
+ },
+ "/news/page/13": {
+  "file": "news__page__13.json",
+  "title": "News & Events | American International University | Kuwait"
+ },
+ "/news/behing-the-curtain-fall-2024": {
+  "file": "news__behing-the-curtain-fall-2024.json",
+  "title": "Behind the Curtain: Unveiling the Magic of University Graduation Ceremonies | AIU"
+ },
+ "/news/early-bird-applications-now-open-fall-2024": {
+  "file": "news__early-bird-applications-now-open-fall-2024.json",
+  "title": "Experience the Advantages of an American Education at AIU | AIU"
+ },
+ "/news/embracing-your-university-graduation-moment-": {
+  "file": "news__embracing-your-university-graduation-moment-.json",
+  "title": "Seize the Stage: Embracing Your University Graduation Moment  | AIU"
+ },
+ "/news/sob-case-competition-recap-spring-2024": {
+  "file": "news__sob-case-competition-recap-spring-2024.json",
+  "title": "Celebrating Success: Highlights from the 3rd Annual AIU School of Business Case Competition | AIU"
+ },
+ "/news/dual-qualifications-through-cmi-at-the-aiu-business-school": {
+  "file": "news__dual-qualifications-through-cmi-at-the-aiu-business-school.json",
+  "title": "Receive Dual Qualifications through CMI at the AIU School of Business  | AIU"
+ },
+ "/news/aiu-s-capital-markets-authority-field-trip": {
+  "file": "news__aiu-s-capital-markets-authority-field-trip.json",
+  "title": "Empowering Tomorrow's Financial Leaders: AIU's Capital Markets Authority Field Trip  | AIU"
+ },
+ "/news/ben-ashman-journey-with-nasa-in-aerospace-engineering": {
+  "file": "news__ben-ashman-journey-with-nasa-in-aerospace-engineering.json",
+  "title": "Exploring the Stars: Dr. Ben Ashman's Journey with NASA in Aerospace Engineering | AIU"
+ },
+ "/news/aiu-unveils-futuristic-technology-tracks": {
+  "file": "news__aiu-unveils-futuristic-technology-tracks.json",
+  "title": "AIU Unveils Futuristic Technology Tracks: Empowering Tomorrow's Innovators | AIU"
+ },
+ "/news/page/14": {
+  "file": "news__page__14.json",
+  "title": "News & Events | American International University | Kuwait"
+ },
+ "/news/american-international-university-achieves-cmi-accreditation": {
+  "file": "news__american-international-university-achieves-cmi-accreditation.json",
+  "title": "American International University Achieves CMI Accreditation | AIU"
+ },
+ "/news/michael-barratt--nasa-astronaut-and-physician-": {
+  "file": "news__michael-barratt--nasa-astronaut-and-physician-.json",
+  "title": "Exploring the Stars: The Inspiring Journey of Dr. Michael Reed Barratt, NASA Astronaut and Physician | AIU"
+ },
+ "/news/explore-renewable-energy-specialization-at-aiu": {
+  "file": "news__explore-renewable-energy-specialization-at-aiu.json",
+  "title": "Unveiling the Future of Sustainable Energy:<br />\nExplore Renewable Energy Specialization at AIU | AIU"
+ },
+ "/news/scenes-of-ariss-connection": {
+  "file": "news__scenes-of-ariss-connection.json",
+  "title": "AIU Makes Historic Connection With the International Space Station  | AIU"
+ },
+ "/news/experience-vibrant-campus-life-at-aiu": {
+  "file": "news__experience-vibrant-campus-life-at-aiu.json",
+  "title": "Experience Vibrant Campus Life at American International University | AIU"
+ },
+ "/news/clinical-laboratory-sciences-specialization-at-aiu": {
+  "file": "news__clinical-laboratory-sciences-specialization-at-aiu.json",
+  "title": "Journey into Discovery: Explore Clinical Laboratory Sciences Specialization at AIU | AIU"
+ },
+ "/news/aiu-connects-with-ariss-fall-2024": {
+  "file": "news__aiu-connects-with-ariss-fall-2024.json",
+  "title": "Exploring the Skies: Amateur Radio on the International Space Station | AIU"
+ },
+ "/news/navigating-the-intersection-of-engineering-and-leadership": {
+  "file": "news__navigating-the-intersection-of-engineering-and-leadership.json",
+  "title": "Navigating the Intersection of Engineering and Leadership: Engineering Management Post | AIU"
+ },
+ "/news/page/15": {
+  "file": "news__page__15.json",
+  "title": "News & Events | American International University | Kuwait"
+ },
+ "/news/why-apply-early-to-university-fall-2024": {
+  "file": "news__why-apply-early-to-university-fall-2024.json",
+  "title": "Why High School Students Should Apply Early to University | AIU"
+ },
+ "/news/bioinformatics-in-kuwait-fall-2024": {
+  "file": "news__bioinformatics-in-kuwait-fall-2024.json",
+  "title": "Bioinformatics: Exploring a New Frontier of Discovery | AIU"
+ },
+ "/news/eid-in-kuwait-fall-2024": {
+  "file": "news__eid-in-kuwait-fall-2024.json",
+  "title": "Embracing the Joy of Eid in Kuwait: A Journey Through Tradition and Community | AIU"
+ },
+ "/news/industrial-digitization-and-future-factories-fall-2024": {
+  "file": "news__industrial-digitization-and-future-factories-fall-2024.json",
+  "title": "Master the Future of Manufacturing: Dive into AIU&rsquo;s Industrial Digitization and Future Factories Specialization  | AIU"
+ },
+ "/news/renewable-energy-specialization-at-aiu-fall-2024": {
+  "file": "news__renewable-energy-specialization-at-aiu-fall-2024.json",
+  "title": "Explore the New Renewable Energy Specialization at AIU  | AIU"
+ },
+ "/news/sustainable-design-in-engineering-at-aiu-fall-2024": {
+  "file": "news__sustainable-design-in-engineering-at-aiu-fall-2024.json",
+  "title": "Revolutionizing the Future: Sustainable Design in Engineering at AIU  | AIU"
+ },
+ "/news/the-ultimate-guide-to-fasting-in-university-life": {
+  "file": "news__the-ultimate-guide-to-fasting-in-university-life.json",
+  "title": "Balancing Health & Study: The Ultimate Guide to Fasting in University Life | AIU"
+ },
+ "/news/smart-electronics-iot-specilization-for-fall-2024": {
+  "file": "news__smart-electronics-iot-specilization-for-fall-2024.json",
+  "title": "AIU's New Specialization in Smart Electronics & Internet of Things | AIU"
+ },
+ "/news/page/16": {
+  "file": "news__page__16.json",
+  "title": "News & Events | American International University | Kuwait"
+ },
+ "/news/blockchain-specilization-for-fall-2024": {
+  "file": "news__blockchain-specilization-for-fall-2024.json",
+  "title": "AIU Launches Blockchain Technology Specialization <br />\n  | AIU"
+ },
+ "/news/new-data-science-specialization-fall-2024": {
+  "file": "news__new-data-science-specialization-fall-2024.json",
+  "title": "Empowering Futures: AIU's Data Science Specialization  | AIU"
+ },
+ "/news/new-ai-specialization-fall-2024": {
+  "file": "news__new-ai-specialization-fall-2024.json",
+  "title": "Breaking Ground: AIU's Revolutionary AI Specialization  | AIU"
+ },
+ "/news/embracing-family-traditions--ramadan-in-kuwait-": {
+  "file": "news__embracing-family-traditions--ramadan-in-kuwait-.json",
+  "title": "Embracing Family Traditions: Ramadan in Kuwait  | AIU"
+ },
+ "/news/smart-cities-at-aiu-fall-2024": {
+  "file": "news__smart-cities-at-aiu-fall-2024.json",
+  "title": "Revolutionizing Urban Development: AIU Introduces Smart Cities as a Specialization  | AIU"
+ },
+ "/news/important-lessons-to-learn-during-ramadan-fall-2024": {
+  "file": "news__important-lessons-to-learn-during-ramadan-fall-2024.json",
+  "title": "5 Important Lessons to Learn During Ramadan | AIU"
+ },
+ "/news/cybersecurity-at-aiu-fall-2024": {
+  "file": "news__cybersecurity-at-aiu-fall-2024.json",
+  "title": "Cybersecurity at AIU: Shaping the Future of Digital Protection | AIU"
+ },
+ "/news/health-wellness-in-ramadan-a-guide-for-students-fall-2024": {
+  "file": "news__health-wellness-in-ramadan-a-guide-for-students-fall-2024.json",
+  "title": "Health & Wellness in Ramadan: A Guide for Students | AIU"
+ },
+ "/news/page/17": {
+  "file": "news__page__17.json",
+  "title": "News & Events | American International University | Kuwait"
+ },
+ "/news/aiu-academic-with-exciting-new-specializations": {
+  "file": "news__aiu-academic-with-exciting-new-specializations.json",
+  "title": "AIU Announces Exciting New Specializations: Smart Cities, Cybersecurity, AI and More. | AIU"
+ },
+ "/news/accounting-major-fall-2024-": {
+  "file": "news__accounting-major-fall-2024-.json",
+  "title": "What You Need to Know About Becoming an Accounting Major | AIU"
+ },
+ "/news/beyond-oil--kuwait-s-quest-for-technological-diversity": {
+  "file": "news__beyond-oil--kuwait-s-quest-for-technological-diversity.json",
+  "title": "Beyond Oil: Kuwait's Quest for Technological Diversity | AIU"
+ },
+ "/news/a-spotlight-on-kuwait-s-humanitarian-philanthropy": {
+  "file": "news__a-spotlight-on-kuwait-s-humanitarian-philanthropy.json",
+  "title": "A Spotlight on Kuwait's Humanitarian Philanthropy | AIU"
+ },
+ "/news/231092": {
+  "file": "news__231092.json",
+  "title": "AIU Kuwait Partners with ASU Thunderbird  | AIU"
+ },
+ "/news/significance-of-kuwait-national-and-liberation-day": {
+  "file": "news__significance-of-kuwait-national-and-liberation-day.json",
+  "title": "Significance of Kuwait National and Liberation Day to Kuwait Vision 2035 | AIU"
+ },
+ "/news/why-showcase-your-work-at-design-week-": {
+  "file": "news__why-showcase-your-work-at-design-week-.json",
+  "title": "Why Showcase Your Work at AIU Design Week? | AIU"
+ },
+ "/news/welcome-to-spring-2024-semester": {
+  "file": "news__welcome-to-spring-2024-semester.json",
+  "title": "Welcome to the Spring 2024 Semester at AIU | AIU"
+ },
+ "/news/page/18": {
+  "file": "news__page__18.json",
+  "title": "News & Events | American International University | Kuwait"
+ },
+ "/news/your-first-semester-at-aiu-spring-2024": {
+  "file": "news__your-first-semester-at-aiu-spring-2024.json",
+  "title": "Your First Semester at AIU: Essential Tips for a Successful Start | AIU"
+ },
+ "/news/tips-university-experience--a-guide-for-new-students": {
+  "file": "news__tips-university-experience--a-guide-for-new-students.json",
+  "title": "5 Tips to Boost Your University Experience: A Guide for New Students | AIU"
+ },
+ "/news/230976": {
+  "file": "news__230976.json",
+  "title": "Apply Now and Start Your Degree This January! | AIU"
+ },
+ "/news/230969": {
+  "file": "news__230969.json",
+  "title": "Welcoming Mr. Richard Johnson as Our New CEO.  | AIU"
+ },
+ "/news/230973": {
+  "file": "news__230973.json",
+  "title": "5 Essential Tips for a Productive Winter Break | AIU"
+ },
+ "/news/future-pathways---kuwaiti-students-with-career-insights": {
+  "file": "news__future-pathways---kuwaiti-students-with-career-insights.json",
+  "title": "Future Pathways: Empowering Kuwaiti Students with Career Insights | AIU"
+ },
+ "/news/230855": {
+  "file": "news__230855.json",
+  "title": "Deep Dive: AIU Students Visit Al Ahmed Naval Base | AIU"
+ },
+ "/news/230842": {
+  "file": "news__230842.json",
+  "title": "Setting Standards: The AI & Cybersecurity GCC Forum | AIU"
+ },
+ "/news/page/19": {
+  "file": "news__page__19.json",
+  "title": "News & Events | American International University | Kuwait"
+ },
+ "/news/scenes-from-the-second-annual-aiu-film-festival": {
+  "file": "news__scenes-from-the-second-annual-aiu-film-festival.json",
+  "title": "Scenes from the Second Annual AIU Film Festival | AIU"
+ },
+ "/news/week-long-cinematic-delight--aiu-s-film-festival-week": {
+  "file": "news__week-long-cinematic-delight--aiu-s-film-festival-week.json",
+  "title": "Week-Long Cinematic Delight: AIU's Film Festival Week | AIU"
+ },
+ "/news/230557": {
+  "file": "news__230557.json",
+  "title": "A Convergence: AI & Blockchain | AIU"
+ },
+ "/news/230551": {
+  "file": "news__230551.json",
+  "title": "Global Biotechnology Week: Driving Innovation | AIU"
+ },
+ "/news/the-magic-of-cinema--exploring-the-power-of-films": {
+  "file": "news__the-magic-of-cinema--exploring-the-power-of-films.json",
+  "title": "The Magic of Cinema: Exploring the Power of Films | AIU"
+ },
+ "/news/aiu-film-festival-announcement-2023": {
+  "file": "news__aiu-film-festival-announcement-2023.json",
+  "title": "AIU Announces Second Annual Film Festival in Partnership with Cinescape | AIU"
+ },
+ "/news/230496": {
+  "file": "news__230496.json",
+  "title": "An Authentic American Experience in Kuwait: Spring 2024 Admissions Open | AIU"
+ },
+ "/news/aiu-students-meet-greet": {
+  "file": "news__aiu-students-meet-greet.json",
+  "title": "Meet & Greets: An Academic Introduction! | AIU"
+ },
+ "/news/page/20": {
+  "file": "news__page__20.json",
+  "title": "News & Events | American International University | Kuwait"
+ },
+ "/news/230452": {
+  "file": "news__230452.json",
+  "title": "Dr. Anas Alfaris - Our Keynote Speaker for the AI & Cybersecurity GCC Forum 2023 | AIU"
+ },
+ "/news/behind-the-scenes--how-movies-are-made": {
+  "file": "news__behind-the-scenes--how-movies-are-made.json",
+  "title": "Behind the Scenes: How Movies Are Made | AIU"
+ },
+ "/news/230416": {
+  "file": "news__230416.json",
+  "title": "AIU Partners with University of Miami: Furthering Advanced Autonomous Mobility | AIU"
+ },
+ "/news/what-makes-a-great-movie-so-great-": {
+  "file": "news__what-makes-a-great-movie-so-great-.json",
+  "title": "What Makes a Great Movie So Great? | AIU"
+ },
+ "/news/230397": {
+  "file": "news__230397.json",
+  "title": "AIU and KFH Commit to the Development of the Kuwaiti Workforce | AIU"
+ },
+ "/news/cloud-computing--the-future-of-education": {
+  "file": "news__cloud-computing--the-future-of-education.json",
+  "title": "Unleashing the Benefits of Cloud Computing: The Future of Education | AIU"
+ },
+ "/news/ai--redefining-our-futures--today": {
+  "file": "news__ai--redefining-our-futures--today.json",
+  "title": "AI: Redefining Our Futures, Today | AIU"
+ },
+ "/news/230344": {
+  "file": "news__230344.json",
+  "title": "Enhancing The Campus Experience: The Visitor Center at AIU | AIU"
+ },
+ "/news/page/21": {
+  "file": "news__page__21.json",
+  "title": "News & Events | American International University | Kuwait"
+ },
+ "/news/exploring-crucial-cybersecurity-topics": {
+  "file": "news__exploring-crucial-cybersecurity-topics.json",
+  "title": "Safeguarding the Digital Realm: Exploring Crucial Cybersecurity Topics | AIU"
+ },
+ "/news/must-see-films-before-turning-25": {
+  "file": "news__must-see-films-before-turning-25.json",
+  "title": "A Cinematic Journey: Must-See Films Before You Turn 25 | AIU"
+ },
+ "/news/scenes-of-nso-fall-2023": {
+  "file": "news__scenes-of-nso-fall-2023.json",
+  "title": "Scenes from NSO Fall 2023 | AIU"
+ },
+ "/news/scenes-from-day-1-of-nso-fall-2023": {
+  "file": "news__scenes-from-day-1-of-nso-fall-2023.json",
+  "title": "Scenes from Day 1 of NSO Fall 2023 | AIU"
+ },
+ "/news/ai-and-cybersecurity-forum-annoucnement-2023": {
+  "file": "news__ai-and-cybersecurity-forum-annoucnement-2023.json",
+  "title": "The AI & Cybersecurity GCC Forum | November 15, 2023 | AIU"
+ },
+ "/news/information-fair-2023": {
+  "file": "news__information-fair-2023.json",
+  "title": "AIU's Information Resource Fair 2023! | AIU"
+ },
+ "/news/aiu-welcomes-new-faculty": {
+  "file": "news__aiu-welcomes-new-faculty.json",
+  "title": "AIU Welcomes New Faculty for Fall 2023 | AIU"
+ },
+ "/news/tips-high-school-students-prepare-for-university-life": {
+  "file": "news__tips-high-school-students-prepare-for-university-life.json",
+  "title": "5 Essential Tips to Help High School Students Prepare for University Life | AIU"
+ },
+ "/news/page/22": {
+  "file": "news__page__22.json",
+  "title": "News & Events | American International University | Kuwait"
+ },
+ "/news/your-guide-to-new-student-orientation-fall-2023": {
+  "file": "news__your-guide-to-new-student-orientation-fall-2023.json",
+  "title": "Unveiling Excellence: Your Ultimate Guide to AIU's New Student Orientation | AIU"
+ },
+ "/news/aiu-x-360-fm---episode-7": {
+  "file": "news__aiu-x-360-fm---episode-7.json",
+  "title": "AIU X 360 FM | Episode 7 | AIU"
+ },
+ "/news/aiu-x-360-fm---episode-6": {
+  "file": "news__aiu-x-360-fm---episode-6.json",
+  "title": "AIU X 360 FM | Episode 6 | AIU"
+ },
+ "/news/transfer-student-application-process-fall-2023": {
+  "file": "news__transfer-student-application-process-fall-2023.json",
+  "title": "A Step-by-Step Guide for Transfer Students: Completing Your AIU Application Process | AIU"
+ },
+ "/news/navigating-the-aiu-application-process-": {
+  "file": "news__navigating-the-aiu-application-process-.json",
+  "title": "Navigating the AIU Application Process: Your Step-by-Step Guide | AIU"
+ },
+ "/news/aiu-x-360-fm---episode-5": {
+  "file": "news__aiu-x-360-fm---episode-5.json",
+  "title": "AIU X 360 FM | Episode 5 | AIU"
+ },
+ "/news/aiu-x-360-fm---episode-4": {
+  "file": "news__aiu-x-360-fm---episode-4.json",
+  "title": "AIU X 360 FM | Episode 4 | AIU"
+ },
+ "/news/aiu-------ep-10": {
+  "file": "news__aiu-------ep-10.json",
+  "title": "؟AIU ليش | Ep 10 | AIU"
+ },
+ "/news/page/23": {
+  "file": "news__page__23.json",
+  "title": "News & Events | American International University | Kuwait"
+ },
+ "/news/aiu-------ep-9": {
+  "file": "news__aiu-------ep-9.json",
+  "title": "؟AIU ليش | Ep 9 | AIU"
+ },
+ "/news/reasons-to-choose-aiu-for-interior-design": {
+  "file": "news__reasons-to-choose-aiu-for-interior-design.json",
+  "title": "5 Reasons to Choose American International University for Interior Design | AIU"
+ },
+ "/news/aiu-x-360-fm---episode-3": {
+  "file": "news__aiu-x-360-fm---episode-3.json",
+  "title": "AIU X 360 FM | Episode 3 | AIU"
+ },
+ "/news/aiu-x-360-fm---episode-2": {
+  "file": "news__aiu-x-360-fm---episode-2.json",
+  "title": "AIU X 360 FM | Episode 2 | AIU"
+ },
+ "/news/fm-live-on-campus": {
+  "file": "news__fm-live-on-campus.json",
+  "title": "AIU Hosts 360FM Live on Campus | AIU"
+ },
+ "/news/aiu-------ep-8": {
+  "file": "news__aiu-------ep-8.json",
+  "title": "؟AIU ليش | Ep 8 | AIU"
+ },
+ "/news/aiu-------ep-7": {
+  "file": "news__aiu-------ep-7.json",
+  "title": "؟AIU ليش | Ep 7 | AIU"
+ },
+ "/news/reasons-to-choose-aiu-for-biotechnology": {
+  "file": "news__reasons-to-choose-aiu-for-biotechnology.json",
+  "title": "5 Reasons to Choose American International University for Biotechnology | AIU"
+ },
+ "/news/page/24": {
+  "file": "news__page__24.json",
+  "title": "News & Events | American International University | Kuwait"
+ },
+ "/news/aiu-------ep-5": {
+  "file": "news__aiu-------ep-5.json",
+  "title": "؟AIU ليش | Ep 6 | AIU"
+ },
+ "/news/aiu-------ep-4": {
+  "file": "news__aiu-------ep-4.json",
+  "title": "؟AIU ليش | Ep 5 | AIU"
+ },
+ "/news/230120": {
+  "file": "news__230120.json",
+  "title": "AIU Design Student Gains Recgonition as a High-Performing Intern. | AIU"
+ },
+ "/news/230116": {
+  "file": "news__230116.json",
+  "title": "؟AIU ليش | Ep 4 | AIU"
+ },
+ "/news/230112": {
+  "file": "news__230112.json",
+  "title": "؟AIU ليش | Ep 3 | AIU"
+ },
+ "/news/five-reasons-why-choose-aiu-for-biomedical-engineering": {
+  "file": "news__five-reasons-why-choose-aiu-for-biomedical-engineering.json",
+  "title": "5 Reasons to choose American International University for Biomedical Engineering"
+ },
+ "/news/230101": {
+  "file": "news__230101.json",
+  "title": "A Step-by-Step Guide to Choosing Your University Major | AIU"
+ },
+ "/news/230096": {
+  "file": "news__230096.json",
+  "title": "؟AIU ليش | Ep 2 | AIU"
+ },
+ "/news/page/25": {
+  "file": "news__page__25.json",
+  "title": "News & Events | American International University | Kuwait"
+ },
+ "/news/230086": {
+  "file": "news__230086.json",
+  "title": "AIU Partners with 360FM | AIU"
+ },
+ "/news/230091": {
+  "file": "news__230091.json",
+  "title": "؟AIU ليش | Ep 1 | AIU"
+ },
+ "/news/celebrating-excellence-nobathembu-letsoenyo": {
+  "file": "news__celebrating-excellence-nobathembu-letsoenyo.json",
+  "title": "Celebrating Excellence: Ms. Nobathembu Letsoenyo Wins Outstanding Leadership Award | AIU"
+ },
+ "/news/230080": {
+  "file": "news__230080.json",
+  "title": "AIU ليش  | AIU"
+ },
+ "/news/aiu-the-best-choice-for-you": {
+  "file": "news__aiu-the-best-choice-for-you.json",
+  "title": "AIU - The Best Choice For You | AIU"
+ },
+ "/news/230065": {
+  "file": "news__230065.json",
+  "title": "Eid Al-Adha: A Time of Sacrifice and Unity | AIU"
+ },
+ "/news/the-power-of-artificial-intelligence--shaping-the-future": {
+  "file": "news__the-power-of-artificial-intelligence--shaping-the-future.json",
+  "title": "The Power of Artificial Intelligence: Shaping the Future | AIU"
+ },
+ "/news/aiu-commencement-2023---memories-in-pixels-": {
+  "file": "news__aiu-commencement-2023---memories-in-pixels-.json",
+  "title": "AIU Commencement 2023 | Memories & Scenes | AIU"
+ },
+ "/news/page/26": {
+  "file": "news__page__26.json",
+  "title": "News & Events | American International University | Kuwait"
+ },
+ "/news/fostering-innovation---empowering-students": {
+  "file": "news__fostering-innovation---empowering-students.json",
+  "title": "Fostering Innovation and Empowering Students at American International University | AIU"
+ },
+ "/news/launching-students-careers": {
+  "file": "news__launching-students-careers.json",
+  "title": "LinkedIn Workshop: Launching Student Careers Online | AIU"
+ },
+ "/news/write-your-story-2023-": {
+  "file": "news__write-your-story-2023-.json",
+  "title": "Write Your Story 2023 | Shaw Library  | AIU"
+ },
+ "/news/sob-investment-competition-2023": {
+  "file": "news__sob-investment-competition-2023.json",
+  "title": "SOB Investment Competition 2023 | AIU"
+ },
+ "/news/the-de-stress-fest-x-sean-garnier": {
+  "file": "news__the-de-stress-fest-x-sean-garnier.json",
+  "title": "The De-stress Fest X Sean Garnier | AIU"
+ },
+ "/news/annual-spring-design-competition-2023": {
+  "file": "news__annual-spring-design-competition-2023.json",
+  "title": "Annual Spring Design Competition 2023 | AIU"
+ },
+ "/news/strategic-management-case-competition---spring-2023": {
+  "file": "news__strategic-management-case-competition---spring-2023.json",
+  "title": "Strategic Management Case Competition - Spring 2023 | AIU"
+ },
+ "/news/229987": {
+  "file": "news__229987.json",
+  "title": "A Look into Eid Celebrations in Different Countries | AIU"
+ },
+ "/news/page/27": {
+  "file": "news__page__27.json",
+  "title": "News & Events | American International University | Kuwait"
+ },
+ "/news/229983": {
+  "file": "news__229983.json",
+  "title": "Key Takeaways from Ramadan\n<ul>\n</ul>\n | AIU"
+ },
+ "/news/229977": {
+  "file": "news__229977.json",
+  "title": "Celebrate Ramadan with our Spring Student Art Catalog | AIU"
+ },
+ "/news/229972": {
+  "file": "news__229972.json",
+  "title": "AIU Joins the EdUp Experience Podcast   | AIU"
+ },
+ "/news/229968": {
+  "file": "news__229968.json",
+  "title": "Gergean &ndash; A Local Tradition | AIU"
+ },
+ "/news/229958": {
+  "file": "news__229958.json",
+  "title": "Boost Your Ramadan Productivity\n<ul>\n</ul>\n | AIU"
+ },
+ "/news/229954": {
+  "file": "news__229954.json",
+  "title": "AIU Sponsors Alrai Ramadan Series Khayr Ahli | AIU"
+ },
+ "/news/229950": {
+  "file": "news__229950.json",
+  "title": "How to Relax over Spring Break | AIU"
+ },
+ "/news/229946": {
+  "file": "news__229946.json",
+  "title": "Spring Break Study Tips | AIU"
+ },
+ "/news/page/28": {
+  "file": "news__page__28.json",
+  "title": "News & Events | American International University | Kuwait"
+ },
+ "/news/229941": {
+  "file": "news__229941.json",
+  "title": "Explore Kuwait this Spring | AIU"
+ },
+ "/news/229936": {
+  "file": "news__229936.json",
+  "title": "Ramadan Traditions and Cultural Significance\n<ul>\n</ul>\n | AIU"
+ },
+ "/news/229926": {
+  "file": "news__229926.json",
+  "title": "AIU Soccer Team &ndash; A Display of Sportsmanship  | AIU"
+ },
+ "/news/229918": {
+  "file": "news__229918.json",
+  "title": "AIU Sponsors NUKS Annual Conference | AIU"
+ },
+ "/news/229910": {
+  "file": "news__229910.json",
+  "title": "Distinguished Speaker Series with Taibah Alhumaidhi | AIU"
+ },
+ "/news/229905": {
+  "file": "news__229905.json",
+  "title": "AIU Career Fair | Bridging students and employers | AIU"
+ },
+ "/news/229900": {
+  "file": "news__229900.json",
+  "title": "AIU Design Days - A Creative Initiative | AIU"
+ },
+ "/news/aiu-celebrates-kuwait-national-day-2023": {
+  "file": "news__aiu-celebrates-kuwait-national-day-2023.json",
+  "title": "AIU Celebrates Kuwait National Day & Liberation Day | AIU"
+ },
+ "/news/page/29": {
+  "file": "news__page__29.json",
+  "title": "News & Events | American International University | Kuwait"
+ },
+ "/news/towards-kuwait-2035-with-dr--kahled-mahdi": {
+  "file": "news__towards-kuwait-2035-with-dr--kahled-mahdi.json",
+  "title": "Towards Kuwait 2035 with Dr. Kahled Mahdi | AIU"
+ },
+ "/news/aiu-and-kipic-aim-to-enhance-the-kuwaiti-workforce-": {
+  "file": "news__aiu-and-kipic-aim-to-enhance-the-kuwaiti-workforce-.json",
+  "title": "AIU and KIPIC Aim to Enhance the Kuwaiti Workforce | AIU"
+ },
+ "/news/insights-from-entrepreneurship-": {
+  "file": "news__insights-from-entrepreneurship-.json",
+  "title": "Insights on Entrepreneurship  | AIU"
+ },
+ "/news/229874": {
+  "file": "news__229874.json",
+  "title": "Ithkur Allah | A Recap | AIU"
+ },
+ "/news/229867": {
+  "file": "news__229867.json",
+  "title": "AIU Excels at KWSP.E.HE Padel Tournament  | AIU"
+ },
+ "/news/229860": {
+  "file": "news__229860.json",
+  "title": "Work on Campus with OSEP | AIU"
+ },
+ "/news/229852": {
+  "file": "news__229852.json",
+  "title": "GEC Open Day | AIU"
+ },
+ "/news/229848": {
+  "file": "news__229848.json",
+  "title": "Kuwait History | On This Day ... | AIU"
+ },
+ "/news/page/30": {
+  "file": "news__page__30.json",
+  "title": "News & Events | American International University | Kuwait"
+ },
+ "/news/ministry-of-justice-visits-aiu": {
+  "file": "news__ministry-of-justice-visits-aiu.json",
+  "title": "Kuwait Ministry of Justice and AIU: A Future Partnership.<br />\n  | AIU"
+ },
+ "/news/229835": {
+  "file": "news__229835.json",
+  "title": "Ithkur Allah - A Day of Remembrance  | AIU"
+ },
+ "/news/229825": {
+  "file": "news__229825.json",
+  "title": "Scenes from NSO Spring 2023 | AIU"
+ },
+ "/news/229821": {
+  "file": "news__229821.json",
+  "title": "Ithkur Allah - A Collaboration | AIU"
+ },
+ "/news/aiu-welcomes-new-faculty-for-spring-2023": {
+  "file": "news__aiu-welcomes-new-faculty-for-spring-2023.json",
+  "title": "AIU Welcomes New Faculty for Spring 2023 | AIU"
+ },
+ "/news/five-things-for-first-day-at-university": {
+  "file": "news__five-things-for-first-day-at-university.json",
+  "title": "5 Things to do for your first day at university | AIU"
+ },
+ "/news/229793": {
+  "file": "news__229793.json",
+  "title": "AIU Recognized at the 2022 Ellucian Middle East User Conference | AIU"
+ },
+ "/news/229788": {
+  "file": "news__229788.json",
+  "title": "Scenes from 'Ready, Set, STEM!' | AIU"
+ },
+ "/news/page/31": {
+  "file": "news__page__31.json",
+  "title": "News & Events | American International University | Kuwait"
+ },
+ "/news/229782": {
+  "file": "news__229782.json",
+  "title": "Student Artwork Catalog | Winter 2022 | AIU"
+ },
+ "/news/229773": {
+  "file": "news__229773.json",
+  "title": "AIU Film Festival Award Ceremony | AIU"
+ },
+ "/news/229778": {
+  "file": "news__229778.json",
+  "title": "Scenes from AFF 2022 | AIU"
+ },
+ "/news/breast-cancer-awareness": {
+  "file": "news__breast-cancer-awareness.json",
+  "title": "Breast Cancer Awareness - What you need to know | AIU"
+ },
+ "/news/an-outer-space-perspective": {
+  "file": "news__an-outer-space-perspective.json",
+  "title": "AIU welcomes NASA to Kuwait | AIU"
+ },
+ "/news/things-you-can-do-to-improve-mental-health": {
+  "file": "news__things-you-can-do-to-improve-mental-health.json",
+  "title": "8 things you can do to improve your mental health  | AIU"
+ },
+ "/news/229740": {
+  "file": "news__229740.json",
+  "title": "NSO Fall 2022 | AIU"
+ },
+ "/news/229730": {
+  "file": "news__229730.json",
+  "title": "AIU Welcomes Faculty to Campus  | AIU"
+ },
+ "/news/page/32": {
+  "file": "news__page__32.json",
+  "title": "News & Events | American International University | Kuwait"
+ },
+ "/news/things-to-do-in-your-first-week-at-university": {
+  "file": "news__things-to-do-in-your-first-week-at-university.json",
+  "title": "5 things to do in your First Week at University  | AIU"
+ },
+ "/news/rene-magrittes-advertising-legacy": {
+  "file": "news__rene-magrittes-advertising-legacy.json",
+  "title": "Rene Magritte's Advertising Legacy | AIU"
+ },
+ "/news/threesixtyfmoncampus": {
+  "file": "news__threesixtyfmoncampus.json",
+  "title": "360FM Hosts AIU on Diwaniya | AIU"
+ },
+ "/news/asu-student-interns-at-aiu": {
+  "file": "news__asu-student-interns-at-aiu.json",
+  "title": "AIU Makes Impact on ASU Student | AIU"
+ },
+ "/news/229674": {
+  "file": "news__229674.json",
+  "title": "School of Business Launches New Majors: Marketing & Entrepreneurship | AIU"
+ },
+ "/news/aiu-review-muscle-controlled-prostheses": {
+  "file": "news__aiu-review-muscle-controlled-prostheses.json",
+  "title": "Source Localization of Activated Motor Units Towards Advanced Muscle-controlled Prostheses | AIU"
+ },
+ "/news/what-to-do-after-graduation": {
+  "file": "news__what-to-do-after-graduation.json",
+  "title": "So, I&rsquo;ve Graduated from University&hellip; What do I do now? | AIU"
+ },
+ "/news/unesco-chairs-program-strategies": {
+  "file": "news__unesco-chairs-program-strategies.json",
+  "title": "The UNESCO Chairs Program's Strategies on Internationalization of Higher Education Revisited: Being Inclusive or Exclusive?  | AIU"
+ },
+ "/news/page/33": {
+  "file": "news__page__33.json",
+  "title": "News & Events | American International University | Kuwait"
+ },
+ "/news/a-night-of-time-honored-tradition": {
+  "file": "news__a-night-of-time-honored-tradition.json",
+  "title": "AIU Building on Traditions | AIU"
+ },
+ "/news/graduation-a-time-honored-tradition": {
+  "file": "news__graduation-a-time-honored-tradition.json",
+  "title": "Graduation: A Time-Honored Tradition | AIU"
+ },
+ "/news/benefits-of-summer-reading": {
+  "file": "news__benefits-of-summer-reading.json",
+  "title": "Benefits of Summer Reading | AIU"
+ },
+ "/news/what-can-you-do-with-a-degree-in-biotechnology": {
+  "file": "news__what-can-you-do-with-a-degree-in-biotechnology.json",
+  "title": "What can you do with a degree in Biotechnology?  | AIU"
+ },
+ "/news/bringing-students-into-the-real-world": {
+  "file": "news__bringing-students-into-the-real-world.json",
+  "title": "Bringing Our Students Into the Real World. | AIU"
+ },
+ "/news/myelin-repair-potential-of-natural-occurring-hormones": {
+  "file": "news__myelin-repair-potential-of-natural-occurring-hormones.json",
+  "title": "Myelin Repair: Harnessing the Potential of Naturally Occurring Hormones | AIU"
+ },
+ "/news/tips-for-finals-week": {
+  "file": "news__tips-for-finals-week.json",
+  "title": "AIU&rsquo;s Tips for Surviving Finals Week | AIU"
+ },
+ "/news/dual-enrolment-building-creating-opportunity-confidence-": {
+  "file": "news__dual-enrolment-building-creating-opportunity-confidence-.json",
+  "title": "Dual Enrollment- Builds Confidence and Creates Opportunity | AIU"
+ },
+ "/news/page/34": {
+  "file": "news__page__34.json",
+  "title": "News & Events | American International University | Kuwait"
+ },
+ "/news/why-caring-matters": {
+  "file": "news__why-caring-matters.json",
+  "title": "Lessons from Ramadan  - Why Caring Matters   | AIU"
+ },
+ "/news/benefits-of-project-based-learning": {
+  "file": "news__benefits-of-project-based-learning.json",
+  "title": "Benefits of Project-Based Learning in the Classroom  | AIU"
+ },
+ "/news/handwritten-vs-digital-feedback": {
+  "file": "news__handwritten-vs-digital-feedback.json",
+  "title": "Handwritten vs. Digital Feedback: Which is the most effective in improving the writing accuracy of Kuwaiti undergraduate university students? | AIU"
+ },
+ "/news/how-to-utilize-energy-for-your-day": {
+  "file": "news__how-to-utilize-energy-for-your-day.json",
+  "title": "Lessons from Ramadan &ndash; How to utilize energy to your advantage | AIU"
+ },
+ "/news/faculty-spotlight-linda-pine": {
+  "file": "news__faculty-spotlight-linda-pine.json",
+  "title": "Linda Pine, Dean of The Foundation Program, prepares our students for their academic journey.   | AIU"
+ },
+ "/news/reason-for-a-career-in-teaching": {
+  "file": "news__reason-for-a-career-in-teaching.json",
+  "title": "4 Reasons to Think About a Career in Teaching | AIU"
+ },
+ "/news/learning-in-ramadan": {
+  "file": "news__learning-in-ramadan.json",
+  "title": "Lessons from Ramadan &ndash; The Importance of Learning  | AIU"
+ },
+ "/news/is-an-art-infused-curriculum-essential-today": {
+  "file": "news__is-an-art-infused-curriculum-essential-today.json",
+  "title": "Is an art-infused curriculum essential today? | AIU"
+ },
+ "/news/page/35": {
+  "file": "news__page__35.json",
+  "title": "News & Events | American International University | Kuwait"
+ },
+ "/schools/education": {
+  "file": "schools__education.json",
+  "title": "School of Education | American International University Kuwait"
+ },
+ "/news/aiur-imagining-the-cosmopolitan-global-citizen": {
+  "file": "news__aiur-imagining-the-cosmopolitan-global-citizen.json",
+  "title": "AIU Review - Imagining the Cosmopolitan Global Citizen? Parentsʼ Choice of International Schools in Kuwait | AIU"
+ },
+ "/news/lessons-from-ramadan-caring-for-others": {
+  "file": "news__lessons-from-ramadan-caring-for-others.json",
+  "title": "Lessons from Ramadan - Caring for Others  | AIU"
+ },
+ "/news/aiu-review-the-consolidated-culture": {
+  "file": "news__aiu-review-the-consolidated-culture.json",
+  "title": "AIU Review - The Consolidated Culture | AIU"
+ },
+ "/news/at-the-violet-hour": {
+  "file": "news__at-the-violet-hour.json",
+  "title": "AT THE VIOLET HOUR - An Art Exhibition at AIU | AIU"
+ },
+ "/news/why-is-networking-important-in-college": {
+  "file": "news__why-is-networking-important-in-college.json",
+  "title": "Why is networking important in college? | AIU"
+ },
+ "/news/ambassador-jamal-inspires-the-next-generation": {
+  "file": "news__ambassador-jamal-inspires-the-next-generation.json",
+  "title": "<br />\nAmbassador Jamal Al Nasafi Inspires the Next Generation of Leaders at AIU  | AIU"
+ },
+ "/news/brief-introduction-to-graphic-design": {
+  "file": "news__brief-introduction-to-graphic-design.json",
+  "title": "Graphic Design: A Brief Introduction | AIU"
+ },
+ "/news/award-winning-physicist-kostya-novoselov-to-visit-aiu": {
+  "file": "news__award-winning-physicist-kostya-novoselov-to-visit-aiu.json",
+  "title": "Award-Winning Physicist Kostya Novoselov to Visit AIU  | AIU"
+ },
+ "/news/page/36": {
+  "file": "news__page__36.json",
+  "title": "News & Events | American International University | Kuwait"
+ },
+ "/news/aiu-review-the-surreal-creativity-in-window-display-designs": {
+  "file": "news__aiu-review-the-surreal-creativity-in-window-display-designs.json",
+  "title": "AIU Review - The Surreal Creativity in Window Display Designs | AIU"
+ },
+ "/news/faculty-highlight-mr-saleh-al-fatimi": {
+  "file": "news__faculty-highlight-mr-saleh-al-fatimi.json",
+  "title": "Mr. Saleh Al-Fatimi - Designing Kuwait's Future  | AIU"
+ },
+ "/news/the-evolution-project-to-visit-aiu": {
+  "file": "news__the-evolution-project-to-visit-aiu.json",
+  "title": "The Evolution Project to Visit AIU | AIU"
+ },
+ "/news/a-kuwaiti-national-day-celebration-at-aiu": {
+  "file": "news__a-kuwaiti-national-day-celebration-at-aiu.json",
+  "title": "A Kuwaiti National Day Celebration at AIU | AIU"
+ },
+ "/news/blockchain-applications-cryptocurrency": {
+  "file": "news__blockchain-applications-cryptocurrency.json",
+  "title": "AIU Review - Blockchain Applications: Cryptocurrency/Bitcoin and Cross Border Payments | AIU"
+ },
+ "/news/humanity-communication-curiosity-kate-daudy": {
+  "file": "news__humanity-communication-curiosity-kate-daudy.json",
+  "title": "Humanity, Communication, Curiosity - Kate Daudy | AIU"
+ },
+ "/news/what-does-it-take-to-become-a-market-research-analyst--": {
+  "file": "news__what-does-it-take-to-become-a-market-research-analyst--.json",
+  "title": "What does it take to become a Market Research Analyst?  | AIU"
+ },
+ "/news/heritage-hour---kuwaiti-art": {
+  "file": "news__heritage-hour---kuwaiti-art.json",
+  "title": "Heritage Hour - Kuwaiti Art | AIU"
+ },
+ "/news/page/37": {
+  "file": "news__page__37.json",
+  "title": "News & Events | American International University | Kuwait"
+ },
+ "/news/heritage-hour-kuwaiti-fashion": {
+  "file": "news__heritage-hour-kuwaiti-fashion.json",
+  "title": "Heritage Hour- Kuwaiti Fashion | AIU"
+ },
+ "/news/aiu-review-case-for-fusion-of-accounting-faculty-expertise": {
+  "file": "news__aiu-review-case-for-fusion-of-accounting-faculty-expertise.json",
+  "title": "AIU Review - Case for Fusion of Accounting Faculty Expertise | AIU"
+ },
+ "/news/heritage-hour-kuwaiti-cuisine": {
+  "file": "news__heritage-hour-kuwaiti-cuisine.json",
+  "title": "Heritage Hour- Kuwaiti Cuisine | AIU"
+ },
+ "/news/faculty-spotlight-an-experience-worth-sharing": {
+  "file": "news__faculty-spotlight-an-experience-worth-sharing.json",
+  "title": "Faculty Spotlight - Dr. Leslie Chan, Ph.D. - An Experience Worth Sharing | AIU"
+ },
+ "/news/careers-in-crypto": {
+  "file": "news__careers-in-crypto.json",
+  "title": "Upcoming Careers in the World of Crypto | AIU"
+ },
+ "/news/a-look-into-kuwiati-music": {
+  "file": "news__a-look-into-kuwiati-music.json",
+  "title": "Heritage Hour - A look into Kuwaiti Music  | AIU"
+ },
+ "/news/a-national-day-to-look-forward-to": {
+  "file": "news__a-national-day-to-look-forward-to.json",
+  "title": "A National Day to look forward to | AIU"
+ },
+ "/news/how-to-deal-with-stress-management-for-students": {
+  "file": "news__how-to-deal-with-stress-management-for-students.json",
+  "title": "How to Deal with Stress as a Student | AIU"
+ },
+ "/news/page/38": {
+  "file": "news__page__38.json",
+  "title": "News & Events | American International University | Kuwait"
+ },
+ "/news/dr-mazin-sirry-faculty-spotlight": {
+  "file": "news__dr-mazin-sirry-faculty-spotlight.json",
+  "title": "Faculty Spotlight - Dr. Mazin Sirry Ph.D. leads AIU and Kuwait into the future. | AIU"
+ },
+ "/news/how-to-pick-a-university-major": {
+  "file": "news__how-to-pick-a-university-major.json",
+  "title": "How to Pick a University Major | AIU"
+ },
+ "/news/healthy-eating-for-university-students": {
+  "file": "news__healthy-eating-for-university-students.json",
+  "title": "Healthy eating choices are important for university students | AIU"
+ },
+ "/news/faculty-highlight-aalia-behbehani": {
+  "file": "news__faculty-highlight-aalia-behbehani.json",
+  "title": "Faculty Spotlight - How playing video games led to one Kuwaiti woman leading students in the classroom. | AIU"
+ },
+ "/news/engaged-students--are-successful-students": {
+  "file": "news__engaged-students--are-successful-students.json",
+  "title": "Engaged Students are Successful Students | AIU"
+ },
+ "/news/how-to-revamp-yourself-for-2022": {
+  "file": "news__how-to-revamp-yourself-for-2022.json",
+  "title": "How to Revamp Yourself for 2022 | AIU"
+ },
+ "/news/facultyspotlight-faisal-alreshaid": {
+  "file": "news__facultyspotlight-faisal-alreshaid.json",
+  "title": "Faculty Spotlight - Marketing talent, Dr. Faisal Alreshaid | AIU"
+ },
+ "/news/empowering-faculty-to-empower-students": {
+  "file": "news__empowering-faculty-to-empower-students.json",
+  "title": "Empowering Faculty to Empower Students | AIU"
+ },
+ "/news/page/39": {
+  "file": "news__page__39.json",
+  "title": "News & Events | American International University | Kuwait"
+ },
+ "/news/the-financial-reality-of-education": {
+  "file": "news__the-financial-reality-of-education.json",
+  "title": "The Financial Reality of Education  | AIU"
+ },
+ "/news/aiu-students-find-success": {
+  "file": "news__aiu-students-find-success.json",
+  "title": "AIU Students Find Success | AIU"
+ },
+ "/news/scad-student-experience-1": {
+  "file": "news__scad-student-experience-1.json",
+  "title": "The SCAD Student Experience | AIU"
+ },
+ "/news/fs-yasminehasnaoui": {
+  "file": "news__fs-yasminehasnaoui.json",
+  "title": "Faculty Spotlight - Dr. Yasmine Hasnaoui  - Teacher, leader, ambassador.  | AIU"
+ },
+ "/news/prestigious-design-accolade": {
+  "file": "news__prestigious-design-accolade.json",
+  "title": "Prestigious Design Accolade Bestowed to AIU | AIU"
+ },
+ "/news/sbid-project-of-the-week": {
+  "file": "news__sbid-project-of-the-week.json",
+  "title": "&ldquo;University Campus Design Fosters Community and Wellness&rdquo; - SBID on AIU | AIU"
+ },
+ "/news/commercial21": {
+  "file": "news__commercial21.json",
+  "title": "Our newest video is on TV! | AIU"
+ },
+ "/news/huaweiictpartnerhsip": {
+  "file": "news__huaweiictpartnerhsip.json",
+  "title": "Huawei ICT Academy at AIU: A Partnership for the Future | AIU"
+ },
+ "/news/page/40": {
+  "file": "news__page__40.json",
+  "title": "News & Events | American International University | Kuwait"
+ },
+ "/news/advisingsessions": {
+  "file": "news__advisingsessions.json",
+  "title": "Student Testimonials: Academic Advising Sessions | AIU"
+ },
+ "/news/artstudents": {
+  "file": "news__artstudents.json",
+  "title": "Projects from our Design Students! | AIU"
+ },
+ "/news/aiuiez": {
+  "file": "news__aiuiez.json",
+  "title": "Get ready for AIU-IEZ! | AIU"
+ },
+ "/news/celebratekuwait": {
+  "file": "news__celebratekuwait.json",
+  "title": "Celebrate Kuwait with AIU!<br />\n<br />\nتباهى بالوطن | AIU"
+ },
+ "/news/gymopeningsoon": {
+  "file": "news__gymopeningsoon.json",
+  "title": "Opening Soon &ndash; The AIU Athletic Center  | AIU"
+ },
+ "/news/global-supply-chain-management-at-aiu": {
+  "file": "news__global-supply-chain-management-at-aiu.json",
+  "title": "Global Supply Chain Management at AIU | AIU"
+ },
+ "/news/studying-finance-at-american-international-university": {
+  "file": "news__studying-finance-at-american-international-university.json",
+  "title": "Studying Finance at American International University | AIU"
+ },
+ "/news/how-to-apply-to-aiu": {
+  "file": "news__how-to-apply-to-aiu.json",
+  "title": "هل أنت مهتم بالانضمام إلى الجامعة الأمريكية الدولية؟ | AIU"
+ },
+ "/news/page/41": {
+  "file": "news__page__41.json",
+  "title": "News & Events | American International University | Kuwait"
+ },
+ "/news/business-administration-management-a-world-of-oppertunities": {
+  "file": "news__business-administration-management-a-world-of-oppertunities.json",
+  "title": "Business Administration - Management: A World of Opportunities  | AIU"
+ },
+ "/news/studying-design-at-aiu": {
+  "file": "news__studying-design-at-aiu.json",
+  "title": "Studying Design at AIU  | AIU"
+ },
+ "/news/mixology": {
+  "file": "news__mixology.json",
+  "title": "AIU Nominated for the Mixology Awards 2020/21 | AIU"
+ },
+ "/news/biomedical-engineering--bridging-technology-and-medicine": {
+  "file": "news__biomedical-engineering--bridging-technology-and-medicine.json",
+  "title": "Biomedical Engineering: Bridging Technology & Medicine  | AIU"
+ },
+ "/news/studying-accounting": {
+  "file": "news__studying-accounting.json",
+  "title": "Are you thinking of getting a degree in Business Administration - Accounting?  | AIU"
+ },
+ "/news/school-of-architecture-and-design": {
+  "file": "news__school-of-architecture-and-design.json",
+  "title": "School of Architecture and Design <br />\n  | AIU"
+ },
+ "/news/engineering-on-the-rise": {
+  "file": "news__engineering-on-the-rise.json",
+  "title": "Engineering: On The Rise | AIU"
+ },
+ "/news/business-always-present": {
+  "file": "news__business-always-present.json",
+  "title": "Business: Always Present  | AIU"
+ },
+ "/news/page/42": {
+  "file": "news__page__42.json",
+  "title": "News & Events | American International University | Kuwait"
+ },
+ "/news/aic-has-proudly-changed-to-american-international-university": {
+  "file": "news__aic-has-proudly-changed-to-american-international-university.json",
+  "title": "American International College has Proudly Changed to American International University | AIU"
+ },
+ "/news/the-design-gem-hidden-in-the-middle-east": {
+  "file": "news__the-design-gem-hidden-in-the-middle-east.json",
+  "title": "The Design Gem Hidden in the Middle East: AIU, Kuwait | AIU"
+ },
+ "/alumni": {
+  "file": "alumni.json",
+  "title": "Alumni | AIU"
+ },
+ "/testing": {
+  "file": "testing.json",
+  "title": "Student Testing Center | AIU Kuwait"
+ },
+ "/documents": {
+  "file": "documents.json",
+  "title": "Documents | AIU"
+ },
+ "/university-catalog": {
+  "file": "university-catalog.json",
+  "title": "University Catalog | AIU Kuwait"
+ },
+ "/bylaws-and-policies": {
+  "file": "bylaws-and-policies.json",
+  "title": "AIU Bylaws and Policies | AIU"
+ },
+ "/rise": {
+  "file": "rise.json",
+  "title": "AIU RISE Strategy 2026-2030 | American International Uni"
+ },
+ "/graduation-hub": {
+  "file": "graduation-hub.json",
+  "title": "Graduation Hub | AIU"
+ },
+ "/student-wellbeing-care": {
+  "file": "student-wellbeing-care.json",
+  "title": "Office of Student Wellbeing & Care | AIU"
+ },
+ "/visit": {
+  "file": "visit.json",
+  "title": "Visit | AIU"
+ },
+ "/news/234144": {
+  "file": "news__234144.json",
+  "title": "AIU Foundation Students Build Communication Skills Through Capstone Projects | AIU"
+ },
+ "/news/234140": {
+  "file": "news__234140.json",
+  "title": "AIU Alumni Share Career Experiences with Current Students | AIU"
+ },
+ "/news/make-a-move-2026": {
+  "file": "news__make-a-move-2026.json",
+  "title": "AIU Hosts Two Days of Energy, Fitness, and Fun at MAKE A MOVE 2026 | AIU"
+ },
+ "/news/234077": {
+  "file": "news__234077.json",
+  "title": "AIU Celebrates Cultural Diversity with International Day 2026 | AIU"
+ },
+ "/ipt": {
+  "file": "ipt.json",
+  "title": "Institute for Private Training | AIU"
+ },
+ "/academics/234034": {
+  "file": "academics__234034.json",
+  "title": "New Program | AIU"
+ },
+ "/academics/secondary-education-math": {
+  "file": "academics__secondary-education-math.json",
+  "title": "Secondary Education in Math | American International University Kuwait"
+ },
+ "/academics/secondary-education-english": {
+  "file": "academics__secondary-education-english.json",
+  "title": "Secondary Education in English | American International University Kuwait"
+ },
+ "/academics/233909": {
+  "file": "academics__233909.json",
+  "title": "Marketing NEW | AIU"
+ },
+ "/academics/233887": {
+  "file": "academics__233887.json",
+  "title": "Management NEW | AIU"
+ },
+ "/academics/233866": {
+  "file": "academics__233866.json",
+  "title": "Global Supply Chain Management NEW | AIU"
+ },
+ "/academics/math": {
+  "file": "academics__math.json",
+  "title": "Elementary Education in Math | American International University Kuwait"
+ },
+ "/academics/233823": {
+  "file": "academics__233823.json",
+  "title": "Finance NEW | AIU"
+ },
+ "/academics/english": {
+  "file": "academics__english.json",
+  "title": "Elementary Education in English | American International University Kuwait"
+ },
+ "/academics/233781": {
+  "file": "academics__233781.json",
+  "title": "Entrepreneurship NEW | AIU"
+ },
+ "/academics/ba-science-education": {
+  "file": "academics__ba-science-education.json",
+  "title": "Education in Science"
+ },
+ "/academics/233735": {
+  "file": "academics__233735.json",
+  "title": "Accounting NEW | AIU"
+ },
+ "/academics/233485": {
+  "file": "academics__233485.json",
+  "title": "Degree Template | AIU"
+ },
+ "/academics/educational-leadership": {
+  "file": "academics__educational-leadership.json",
+  "title": "Master of Education in Educational Leadership | AIU"
+ },
+ "/academics/robotics": {
+  "file": "academics__robotics.json",
+  "title": "Master of Science in Robotics | AIU"
+ },
+ "/academics/electronics-engineering": {
+  "file": "academics__electronics-engineering.json",
+  "title": "Bachelor of Science in Electrical/Electronics Engineering Technology | AIU"
+ },
+ "/academics/master-engineering-management": {
+  "file": "academics__master-engineering-management.json",
+  "title": "Master of Science in Engineering Management"
+ },
+ "/academics/master-cybersecurity": {
+  "file": "academics__master-cybersecurity.json",
+  "title": "Master of Science in Cybersecurity | AIU"
+ },
+ "/academics/masters-computer-science": {
+  "file": "academics__masters-computer-science.json",
+  "title": "Master of Science in Computer Science | AIU"
+ },
+ "/academics/master-data-science-business-analytics": {
+  "file": "academics__master-data-science-business-analytics.json",
+  "title": "Master of Science in Data Science and Business Analytics | AIU"
+ },
+ "/academics/business-administration-business-technology": {
+  "file": "academics__business-administration-business-technology.json",
+  "title": "Bachelor of Science in Business Administration Business Technology"
+ },
+ "/academics/architecture": {
+  "file": "academics__architecture.json",
+  "title": "Bachelor of Architecture | AIU"
+ },
+ "/academics/fashion-design": {
+  "file": "academics__fashion-design.json",
+  "title": "Bachelor of Fine Arts in Fashion Design | AIU"
+ },
+ "/academics/entrepreneurship": {
+  "file": "academics__entrepreneurship.json",
+  "title": "Entrepreneurship | AIU"
+ },
+ "/academics/marketing": {
+  "file": "academics__marketing.json",
+  "title": "Marketing | AIU"
+ },
+ "/academics/229212": {
+  "file": "academics__229212.json",
+  "title": "Film Production | AIU"
+ },
+ "/academics/business-accounting": {
+  "file": "academics__business-accounting.json",
+  "title": "Accounting | AIU"
+ },
+ "/academics/ba-in-communications": {
+  "file": "academics__ba-in-communications.json",
+  "title": "BA in Communications | AIU"
+ },
+ "/academics/ba-in-english": {
+  "file": "academics__ba-in-english.json",
+  "title": "BA in English | AIU"
+ },
+ "/academics/entrepreneurship-innovation": {
+  "file": "academics__entrepreneurship-innovation.json",
+  "title": "Entrepreneurship & Innovation"
+ },
+ "/academics/business-finance": {
+  "file": "academics__business-finance.json",
+  "title": "Finance | AIU"
+ },
+ "/academics/general-education": {
+  "file": "academics__general-education.json",
+  "title": "General Education Program | American International University Kuwait"
+ },
+ "/academics/global-supply-chain-management": {
+  "file": "academics__global-supply-chain-management.json",
+  "title": "Global Supply Chain Management | AIU"
+ },
+ "/academics/graphic-design-diploma": {
+  "file": "academics__graphic-design-diploma.json",
+  "title": "Graphic Design | AIU"
+ },
+ "/academics/information-systems": {
+  "file": "academics__information-systems.json",
+  "title": "Information Systems | AIU"
+ },
+ "/academics/interior-design-diploma": {
+  "file": "academics__interior-design-diploma.json",
+  "title": "Interior Design | AIU"
+ },
+ "/academics/business-management": {
+  "file": "academics__business-management.json",
+  "title": "Management | AIU"
+ },
+ "/news/234081": {
+  "file": "news__234081.json",
+  "title": "AIU Helps Students Build Career Confidence Through Mock Interview Experience | AIU"
+ },
+ "/news/234070": {
+  "file": "news__234070.json",
+  "title": "Submissions Now Open for the AIU Kuwait International Film Festival 2027 | AIU"
+ },
+ "/news/commencement-2026": {
+  "file": "news__commencement-2026.json",
+  "title": "AIU Celebrates Its Fifth Commencement Ceremony, Honoring Over 600 Graduates | AIU"
+ },
+ "/news/234017": {
+  "file": "news__234017.json",
+  "title": "AIU Showcases Student-Led Businesses at Student Business Spotlight | AIU"
+ },
+ "/aiu-film-screening-2025": {
+  "file": "aiu-film-screening-2025.json",
+  "title": "AIU Film Screening 2025"
+ },
+ "/cinescape-film-screening-2025": {
+  "file": "cinescape-film-screening-2025.json",
+  "title": "Cinescape Film Screening 2025 | AIU"
+ },
+ "/art-contest-gallery/233206": {
+  "file": "art-contest-gallery__233206.json",
+  "title": "Mongolia Flower | AIU"
+ },
+ "/course-descriptions": {
+  "file": "course-descriptions.json",
+  "title": "Course Descriptions | AIU"
+ },
+ "/ipt-2024-2025/232118": {
+  "file": "ipt-2024-2025__232118.json",
+  "title": "Cybersecurity Fundamentals | AIU"
+ },
+ "/ipt-2024-2025/232112": {
+  "file": "ipt-2024-2025__232112.json",
+  "title": "Penetration Testing Essentials - Ethical Hacking | AIU"
+ },
+ "/ipt-2024-2025/232106": {
+  "file": "ipt-2024-2025__232106.json",
+  "title": "Advanced Penetration Testing - Enterprise Focused | AIU"
+ },
+ "/ipt-2024-2025/232100": {
+  "file": "ipt-2024-2025__232100.json",
+  "title": "Security Operations Center - Foundational Analyst | AIU"
+ },
+ "/news/winners-of-the-aiu-kuwait-international-film-festival-2025": {
+  "file": "news__winners-of-the-aiu-kuwait-international-film-festival-2025.json",
+  "title": "Highlights and Winners of the AIU Kuwait International Film Festival 2025 | AIU"
+ },
+ "/course-descriptions/212338": {
+  "file": "course-descriptions__212338.json",
+  "title": "Mechanical Engineering | AIU"
+ },
+ "/course-descriptions/212291": {
+  "file": "course-descriptions__212291.json",
+  "title": "Computer Science | AIU"
+ }
+}

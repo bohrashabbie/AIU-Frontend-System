@@ -42,3 +42,7 @@ next-env.d.ts
 
 # local comparison output
 /comparison/
+
+# scratch output of tools/
+/content/.sample-routes.txt
+/content/asset-failures.txt

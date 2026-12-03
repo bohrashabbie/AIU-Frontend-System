@@ -12,6 +12,11 @@ const eslintConfig = defineConfig([
       "@next/next/no-css-tags": "off",
       "@next/next/no-img-element": "off",
       "@next/next/no-page-custom-font": "off",
+      // Migrated pages run the old site's jQuery block scripts while the page
+      // is parsed, so navigation must be full page loads, not <Link>.
+      "@next/next/no-html-link-for-pages": "off",
+      // Root layouts in the App Router render <head> directly.
+      "@next/next/no-head-element": "off",
     },
   },
   // Override default ignores of eslint-config-next.
@@ -21,6 +26,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Vendor scripts carried over from the old site, served as-is.
+    "public/**",
   ]),
 ]);
 

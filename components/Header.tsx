@@ -42,19 +42,29 @@ function SubmenuItems({ links }: { links: NavLink[] }) {
   );
 }
 
-function SectionLink({ section, children }: { section: NavSection; children: ReactNode }) {
+function SectionLink({
+  section,
+  current = false,
+  children,
+}: {
+  section: NavSection;
+  current?: boolean;
+  children: ReactNode;
+}) {
+  const className = current ? "current" : undefined;
   return section.href === VOID_HREF ? (
-    <VoidLink id={section.id} rel={section.rel}>
+    <VoidLink id={section.id} rel={section.rel} className={className}>
       {children}
     </VoidLink>
   ) : (
-    <a id={section.id} rel={section.rel} href={section.href}>
+    <a id={section.id} rel={section.rel} href={section.href} className={className}>
       {children}
     </a>
   );
 }
 
-export function Header() {
+/** `currentNav` is the id of the main-menu entry to highlight, e.g. `nav_about`. */
+export function Header({ currentNav }: { currentNav?: string }) {
   const [searchOpen, setSearchOpen] = useState(false);
   const [mobileOpen, setMobileOpen] = useState<boolean | undefined>(undefined);
   // Mobile submenus: `shown` is the inline display state, `active` the chevron state.
@@ -151,7 +161,9 @@ export function Header() {
             {mainNav.map((section) => (
               <Fragment key={section.label}>
                 <li>
-                  <SectionLink section={section}>{section.label}</SectionLink>{" "}
+                  <SectionLink section={section} current={!!currentNav && section.id === currentNav}>
+                    {section.label}
+                  </SectionLink>{" "}
                   <ul className="submenu">
                     <SubmenuItems links={section.children} />
                   </ul>

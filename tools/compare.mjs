@@ -21,8 +21,29 @@ const browser = await puppeteer.launch({
   defaultViewport: { width, height: 900, deviceScaleFactor: 1 },
 });
 
+// A page that navigates while being measured (e.g. a bot check reloading the
+// live site) destroys the execution context; start that page over.
 async function snapshot(url, name) {
+  for (let attempt = 1; ; attempt++) {
+    try {
+      return await snapshotOnce(url, name);
+    } catch (e) {
+      if (attempt >= 3 || !/context was destroyed|detached|navigat/i.test(String(e.message))) throw e;
+      console.error(`retrying ${url}: ${e.message}`);
+    }
+  }
+}
+
+async function snapshotOnce(url, name) {
   const page = await browser.newPage();
+  try {
+    return await measure(page, url, name);
+  } finally {
+    await page.close().catch(() => {});
+  }
+}
+
+async function measure(page, url, name) {
   await page.goto(url, { waitUntil: "networkidle2", timeout: 120000 });
   for (let i = 0; i < 30 && /just a moment/i.test(await page.title()); i++) {
     await new Promise((r) => setTimeout(r, 2000));
@@ -84,7 +105,6 @@ async function snapshot(url, name) {
   });
   const file = path.join(outDir, `${name}-w${width}.png`);
   await page.screenshot({ path: file, fullPage: true });
-  await page.close();
   return { ...data, file };
 }
 
